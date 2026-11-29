@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28",
-  "total": 906,
+  "generated": "2026-11-29",
+  "total": 915,
   "articles": [
     {
       "date": "2024-07-01",
@@ -9061,6 +9061,96 @@
       "url": "https://www.researchsquare.com/article/rs-11712832/v1",
       "score": 4,
       "notes": "[TRACK:A] [FLAG:VERIFY] - Empirical Phase-2-relevant yield data for the de-novo binder pipeline: epitope shape dominates design success and in-silico confidence (ipTM) does not predict measured affinity, a caution for Phase-2 target/filter choice; preprint, not peer reviewed; pass-rate and KD figures need source check. DOI 10.21203/rs.3.rs-11712832/v1."
+    },
+    {
+      "date": "2026-11-28",
+      "topic": "Binder engineering & structural characterization",
+      "source": "Angewandte Chemie",
+      "title": "Beyond Nature's Blueprint: Macrocyclic Peptides Containing Unnatural Amino Acids in Therapeutic Development",
+      "summary": "Review surveying design and scaffold strategies for macrocyclic peptides built with unnatural amino acids for therapeutic development.",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/ange.202523959",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE] - Route-M landscape: unnatural-AA macrocyclic scaffolds as sequence-/structure-defined buildable critical-reagent binders."
+    },
+    {
+      "date": "2026-11-28",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed Central",
+      "title": "Sortase-mediated generation of various macrocyclic peptide scaffolds from low-reactivity electrophilic substrates",
+      "summary": "Enzymatic (sortase) route to diverse macrocyclic and bicyclic peptide scaffolds, including a reported TROP2 binder.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13575866/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE;VERIFY] - Route-M scaffold-generation method; source states a ~6 uM TROP2 bicyclic binder (verify against paper)."
+    },
+    {
+      "date": "2026-11-28",
+      "topic": "Binder engineering & structural characterization",
+      "source": "bioRxiv",
+      "title": "Binding of a Macrocyclic Nonapeptide Inhibitor to Histone Deacetylase 6",
+      "summary": "Crystal structure of a macrocyclic nonapeptide bound to HDAC6, a worked example of macrocycle-target co-structure determination.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.10.758213v2",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE;STRUCTURE] - Macrocycle-target co-structure (route-M); methods relevant to designing/validating constrained-peptide binders. Preprint posted 2026-11-03."
+    },
+    {
+      "date": "2026-11-28",
+      "topic": "Critical-reagent deficiency signals",
+      "source": "PubMed Central",
+      "title": "On the achievable consistency of glycan distribution in biomanufacturing of therapeutic mAbs",
+      "summary": "Multi-year dataset (trastuzumab, adalimumab) documenting lot-to-lot glycan-distribution variability as an inherent biomanufacturing limit.",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12895347/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:DEFICIENCY;VERIFY] - Named failure mode: lot-to-lot glycan-distribution variability over ~5 yrs; bears on reference-standard/reagent consistency. Dated Jan 2026 (older)."
+    },
+    {
+      "date": "2026-11-28",
+      "topic": "Critical reagents & analytical methods",
+      "source": "Waters (application note)",
+      "title": "Head-to-Tail Analysis of mRNA by RapiZyme MC1 and Cusativin",
+      "summary": "LC-MS application note describing an RNase-based workflow for mRNA 5'-cap (incl. Cap0/Cap1) and poly(A) characterization.",
+      "url": "https://www.waters.com/nextgen/ca/en/library/application-notes/2026/head-to-tail-analysis-of-mrna-by-rapizyme-mc1-and-cusativin.html",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE] - mRNA 5'-cap (Cap0/Cap1) analytics workflow/reagent; bears on Cap0/Cap1 discrimination candidate theme."
+    },
+    {
+      "date": "2026-11-29",
+      "topic": "AI/ML in protein design",
+      "source": "Patterns (Cell Press)",
+      "title": "FLAb2: Benchmarking reveals that protein AI models cannot yet consistently predict developability properties",
+      "summary": "A 4-million-antibody, 32-study developability benchmark finds 80% of 30 evaluated AI/biophysical models produce no statistically significant correlation, with germline distance accounting for ~37% of protein language models' apparent predictive power.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101183/",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] \u2014 Sits on NL's Phase-2 de-novo-binder developability-prediction axis: tempers reliance on PLM developability oracles and flags a germline-distance confound to control for. VERIFY 4M antibodies / 80% fail / ~37% germline (JHU Gray lab; epub 2026-11-02; DOI 10.1016/j.patter.2026.101713)."
+    },
+    {
+      "date": "2026-11-29",
+      "topic": "AI/ML in protein design",
+      "source": "Nature Communications",
+      "title": "De novo design of miniprotein inhibitors of bacterial adhesins",
+      "summary": "Baker-lab de novo-designed high-affinity, specific miniprotein binders to FimH and Abp chaperone-usher pili adhesins that block host-receptor recognition and are efficacious in murine UTI models.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43003839/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] \u2014 Phase-2 de-novo-binder capability exemplar (IPD pipeline: high-affinity, specific, in-vivo-validated designed binders to a defined protein target); adhesin/UTI biology incidental. VERIFY affinity/specificity + in vivo efficacy (epub 2026-10-09; DOI 10.1038/s41467-026-78123-6)."
+    },
+    {
+      "date": "2026-11-29",
+      "topic": "Binder engineering & structural characterization",
+      "source": "ChemBioChem",
+      "title": "Identifying Small Molecule-Nanobody Pairs via Yeast Surface Display",
+      "summary": "Animal-free synthetic yeast-surface-display discovery of anti-hapten nanobodies (e.g. a sulfonamide binder matured to ~37 nM), with the naive-selection step, not affinity maturation, identified as the sensitivity-limiting bottleneck for small-molecule targets.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43094298/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;VERIFY] \u2014 Route-P animal-free, sequence-defined binder discovery against small-molecule antigens; bears on the ADC-payload-class-binder register theme and names a specific capability limit (naive hapten selection). VERIFY ~37 nM / <30 anti-hapten Nbs reported to date (MSKCC; DOI 10.1002/cbic.70619)."
+    },
+    {
+      "date": "2026-11-29",
+      "topic": "Binder engineering & structural characterization",
+      "source": "FEBS Letters",
+      "title": "Synthetic single-domain antibodies as immunoconjugate therapeutics",
+      "summary": "Review of synthetic single-domain-antibody library construction, stability/developability engineering, and site-specific conjugation strategies for antibody-drug and radioconjugates.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43061827/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Route-P background: synthetic sdAb library design + developability/site-specific-conjugation engineering transferable to NL's buildable-binder capability; ADC/RC therapeutic framing incidental (AstraZeneca; epub 2026-11-20; DOI 10.1002/1873-3468.70498)."
     }
   ]
 }
