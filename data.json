@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29",
-  "total": 915,
+  "generated": "2026-11-30",
+  "total": 920,
   "articles": [
     {
       "date": "2024-07-01",
@@ -9151,6 +9151,56 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43061827/",
       "score": 3,
       "notes": "[TRACK:B] \u2014 Route-P background: synthetic sdAb library design + developability/site-specific-conjugation engineering transferable to NL's buildable-binder capability; ADC/RC therapeutic framing incidental (AstraZeneca; epub 2026-11-20; DOI 10.1002/1873-3468.70498)."
+    },
+    {
+      "date": "2026-11-30",
+      "topic": "Binder engineering & structural characterization",
+      "source": "bioRxiv",
+      "title": "New llama-derived nanobodies enable selective detection and capture of Z-DNA",
+      "summary": "Newly raised camelid nanobodies selectively bind and capture the left-handed Z-DNA conformation, enabling conformation-specific nucleic-acid detection and capture.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43100681/",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE] \u2014 route-P conformation-selective nucleic-acid-binding nanobody; direct parallel to register's anti-dsRNA/J2-replacement and conformation-selective binder themes. bioRxiv preprint, epub 2026-11-18. DOI 10.64898/2026.11.17.765674."
+    },
+    {
+      "date": "2026-11-30",
+      "topic": "Competitive & adjacent landscape",
+      "source": "PubMed",
+      "title": "Nanobody-Mediated Retargeting of SpyTag/SpyCatcher-Based Universal CAR-T Cells Against CD22-Positive Burkitt Lymphoma Cells",
+      "summary": "A modular universal CAR-T platform redirected by nanobodies coupled through covalent SpyTag/SpyCatcher chemistry to target CD22-positive lymphoma cells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107726/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:c] \u2014 covalent SpyTag/SpyCatcher modular retargeting; the covalent-coupling alternative (CHARIOT-type, category c) to NL's non-covalent particle-to-cell engager. Front Biosci (Landmark), pub 2026-11-19. DOI 10.31083/FBL57602."
+    },
+    {
+      "date": "2026-11-30",
+      "topic": "Critical reagents & analytical methods across modalities",
+      "source": "PubMed",
+      "title": "Exploratory characterization of host cell proteins co-purified with monoclonal antibodies during protein A chromatography by LC-MS/MS",
+      "summary": "LC-MS/MS identified 578 CHO host-cell proteins co-purifying with four mAbs across Protein A load, flow-through and elution fractions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107814/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;VERIFY] \u2014 maps the residual-HCP landscape after Protein A, informing coverage a defined recombinant anti-HCP reagent would need (register's anti-HCP-polyclonal-replacement theme). Prep Biochem Biotechnol, epub 2026-11-29. VERIFY 578-HCP count. DOI 10.1080/10826068.2026.2768380."
+    },
+    {
+      "date": "2026-11-30",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed",
+      "title": "Experimentally anchored, MHC-agnostic prediction of immunogenicity and cytokine release",
+      "summary": "EPITOP, a protein language model trained on cytokine-release-verified epitopes, predicts biologic immunogenicity (reported test-set AUC 0.73) without relying on MHC-binding affinity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43061498/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] \u2014 immunogenicity/developability-prediction lever for Phase-2 de-novo binders; MHC-agnostic PLM, commercial (ModeX). Antib Ther, epub 2026-10-10. VERIFY AUC 0.73. DOI 10.1093/abt/tbag050."
+    },
+    {
+      "date": "2026-11-30",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "A de novo FtsA binder blocks late divisome recruitment, unmasking a hidden constriction mechanism",
+      "summary": "A de novo-designed protein binder (L125) predicted to block FtsA oligomerization acts as a precise functional inhibitor of bacterial divisome assembly.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43100442/",
+      "score": 3,
+      "notes": "[TRACK:AB] \u2014 de-novo-designed functional binder campaign (NL's Phase-2 capability); target off-thesis but demonstrates design-to-function precision. bioRxiv preprint, epub 2026-11-16. DOI 10.64898/2026.11.15.766819."
     }
   ]
 }
