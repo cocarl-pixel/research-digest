@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30",
-  "total": 920,
+  "generated": "2026-12-01",
+  "total": 925,
   "articles": [
     {
       "date": "2024-07-01",
@@ -9201,6 +9201,56 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43100442/",
       "score": 3,
       "notes": "[TRACK:AB] \u2014 de-novo-designed functional binder campaign (NL's Phase-2 capability); target off-thesis but demonstrates design-to-function precision. bioRxiv preprint, epub 2026-11-16. DOI 10.64898/2026.11.15.766819."
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Structure-guided mapping identifies a cryptic epitope targeted by synergistic nanobodies against canine parvovirus",
+      "summary": "Camelid VHHs VHH60/VHH180 bind canine parvovirus and feline panleukopenia capsids with sub-nM affinity, and cryo-EM (2.87-3.24 A) maps VHH60 to a cryptic conserved epitope near the capsid two-fold axis overlapping the sialic-acid binding site.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108093/",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:STRUCTURE;CANDIDATE;VERIFY] - cryo-EM VHH/parvovirus-capsid co-structure; a cryptic 2-fold-axis epitope on a parvovirus capsid is a direct structural precedent for an AAV particle-arm VHH (Track A) and the pan-serotype capsid-binder register theme (Track B). VERIFY KD 0.0017-0.608 nM / res 2.87-3.24 A; PDB IDs [UNRETRIEVED]. Nat Commun epub 2026-11-29, DOI 10.1038/s41467-026-79074-8."
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "Critical reagents & analytical methods",
+      "source": "PubMed",
+      "title": "Validation-Dependent Accuracy and Limited Zero-Shot Transfer: A Cross-Database Audit of Lipid Nanoparticle Performance Prediction",
+      "summary": "A provenance-preserving audit of two public LNP datasets finds ML performance prediction is strongly validation-design-dependent, with R2 collapsing to 0.035 under structural-similarity holdout and near-zero predictive power for unseen/later studies, driven by strong source-study signatures.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43093693/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:DEFICIENCY;VERIFY] - named failure mode: public LNP-performance datasets carry source-study leakage (source ID recovered at 99.9%) and the ML models show limited zero-shot transfer, so reported LNP-prediction accuracy is validation-inflated; supports the lot-controllable-LNP-potency and ML-oracle-skepticism theses. VERIFY the R2/AUC figures. Pharmaceutics epub 2026-11-02, DOI 10.3390/pharmaceutics18111408."
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Ribosomal Translation of beta-proline, N-methyl-, and Bicyclic beta-amino Acids Enabled by A-/P-site Dual Activation",
+      "summary": "A dual-activation ribosomal strategy (translation at pH 8.0 plus P-site activator substrates) enables first-time ribosomal incorporation of 12 non-natural residues including N-methyl, beta-proline and bicyclic beta-amino acids, giving up to 10-fold higher yield and expanding rigid-foldamer macrocycle libraries accessible to mRNA-display screening.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113198/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE;VERIFY] - route-M enabling chemistry: broadens the defined non-natural-residue space for mRNA-display macrocycle binder discovery (the newly-admitted route-M class). VERIFY 10x yield / 12 substrates. Angew Chem Int Ed epub 2026-11-30, DOI 10.1002/anie.6373131."
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Lipidated macrocyclic peptide S-880008 inhibits SARS-CoV-2 fusion by suppressing protomer dissociation at conserved spike sites",
+      "summary": "An mRNA-display-derived lipidated macrocyclic peptide binds two cryptic conserved spike sites via a dual peptide-plus-lipid mechanism resolved by cryo-EM, giving broad-spectrum SARS-CoV-2 fusion inhibition.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43086234/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE;STRUCTURE] - route-M exemplar: mRNA-display macrocycle to high-affinity, cryo-EM-resolved binder against cryptic conserved epitopes (a capability precedent for sequence-defined macrocycle reagents); antiviral target incidental. Nat Commun epub 2026-10-28, DOI 10.1038/s41467-026-79042-2."
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed",
+      "title": "Representation Over Architecture: Frozen ESM-2 Embeddings Versus Encoder Design for Protein Secondary Structure Prediction on CB513",
+      "summary": "A controlled factorial study finds frozen ESM-2 embeddings, not encoder architecture, account for ~all the accuracy gain in protein secondary-structure prediction (representation explains 17-20x more variance), but the gain is homology-dependent and undetectable on chains below 50% identity to the pLM pretraining corpus.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111710/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] - pLM-reliability caution for Phase-2 de-novo-binder tooling: ESM-2's apparent power is representation- and homology-driven and vanishes on low-identity sequences (sits with the FLAb2 germline-confound finding logged 2026-11-29). VERIFY +3.00% Q3 / 17-20x variance. Protein J epub 2026-11-30, DOI 10.1007/s10930-026-10363-3."
     }
   ]
 }
