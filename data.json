@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01",
-  "total": 925,
+  "generated": "2026-12-02",
+  "total": 928,
   "articles": [
     {
       "date": "2024-07-01",
@@ -9251,6 +9251,36 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43111710/",
       "score": 3,
       "notes": "[TRACK:AB] [FLAG:VERIFY] - pLM-reliability caution for Phase-2 de-novo-binder tooling: ESM-2's apparent power is representation- and homology-driven and vanishes on low-identity sequences (sits with the FLAb2 germline-confound finding logged 2026-11-29). VERIFY +3.00% Q3 / 17-20x variance. Protein J epub 2026-11-30, DOI 10.1007/s10930-026-10363-3."
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed",
+      "title": "Site-agnostic binding confidence in de novo nanobody design: A structural audit of a 30,000-sequence Boltz campaign against KRAS G12D",
+      "summary": "A structural audit of a 30,000-candidate Boltz de novo nanobody campaign against KRAS G12D finds the pipeline's binding-confidence scores are site-agnostic: the top-ranked designs contact no Switch-II-pocket residue, score equally (ipTM 0.91-0.95) on wild-type and mutant KRAS, and a crystallographically validated binder scored below designs that never approach the pocket.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112745/",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:DEFICIENCY;VERIFY] - named failure mode in a Boltz-based de novo nanobody pipeline: binding confidence (ipTM/composite score) is site-agnostic unless the epitope is specified, so high-confidence designs dock off-target and the scoring function is miscalibrated against a known crystallographic binder. Direct caution for Phase-2 de-novo-binder tooling and against trusting in-silico binding over the BLI particle-arm go/no-go; sits with FLAb2 (2026-11-29) and the LNP-prediction audit (2026-12-01). VERIFY ipTM 0.91-0.95 / 19-22 A off-epitope / 100 ns sims; target KRAS structure PDB 8F0M (no designed-binder co-structure). Biochem Biophys Res Commun epub 2026-11-23, DOI 10.1016/j.bbrc.2026.154927."
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Enhanced Immunocomplex Immunogenicity Enables Isolation of an Anti-immunocomplex Nanobody for Noncompetitive Detection of Microcystins",
+      "summary": "A nanobody-engineering strategy that boosts immunocomplex immunogenicity yields an anti-immunocomplex VHH enabling a noncompetitive, direct-positive-readout immunoassay for a small analyte (microcystins), a format normally hard to achieve for small molecules.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117224/",
+      "score": 3,
+      "notes": "[TRACK:B] - route-P binder-engineering capability: a sequence-defined single-domain antibody that recognises an antibody-analyte immunocomplex, converting a small-analyte assay from competitive to noncompetitive (direct positive readout). Relevant to building designed binders as critical assay reagents; the anti-IC isolation trick is transferable to other small-analyte detection reagents. Anal Chem pub 2026-12-01, DOI 10.1021/acs.analchem.6c05713."
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Streamlined Affinity-Directed Site-Specific Antibody-Drug Conjugation through Thiol-Maleimide Assembly of an Fc-Binding Adaptor",
+      "summary": "A small Fc-binding adaptor protein, assembled onto an antibody via thiol-maleimide chemistry, transfers a payload to a defined lysine to produce homogeneous, defined-DAR antibody-drug conjugates without re-engineering the antibody.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117053/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:CANDIDATE] - an engineered Fc-binding protein used as a reusable conjugation adaptor; bears on the defined Fc-binder reagent register theme (cf. reversible fast-off-rate Fc binders for in-line titer) and on affinity-directed, no-re-engineering coupling as an adjacent route to particle-protein coupling (CHARIOT / covalent-conjugation category). Bioconjug Chem pub 2026-12-01, DOI 10.1021/acs.bioconjchem.6c00530."
     }
   ]
 }
