@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02",
-  "total": 928,
+  "generated": "2026-12-03",
+  "total": 932,
   "articles": [
     {
       "date": "2024-07-01",
@@ -9281,6 +9281,46 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43117053/",
       "score": 3,
       "notes": "[TRACK:AB] [FLAG:CANDIDATE] - an engineered Fc-binding protein used as a reusable conjugation adaptor; bears on the defined Fc-binder reagent register theme (cf. reversible fast-off-rate Fc binders for in-line titer) and on affinity-directed, no-re-engineering coupling as an adjacent route to particle-protein coupling (CHARIOT / covalent-conjugation category). Bioconjug Chem pub 2026-12-01, DOI 10.1021/acs.bioconjchem.6c00530."
+    },
+    {
+      "date": "2026-11-30",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "NeuroBind: De novo design of protein binders against arbitrary targets with programmable properties",
+      "summary": "A de novo protein-binder design method (NeuroBind) reported to generate binders against arbitrary protein targets with programmable properties.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.769921v1",
+      "score": 5,
+      "notes": "[TRACK:AB] - De novo binder design against arbitrary targets is the Phase-2 capability for replacing unowned literature tool sequences (AAVX VHH, anti-PEG clone 3.3) with owned de novo particle/cell arms; also a Track-B designed-binder method. Summary from title only (bioRxiv blocked full-text fetch); programmable-property and performance claims [UNRETRIEVED] - human should read the abstract."
+    },
+    {
+      "date": "2026-11-12",
+      "topic": "Binder engineering & structural characterization",
+      "source": "bioRxiv",
+      "title": "De novo design of antiviral monobody binders",
+      "summary": "De novo computational design of monobody-scaffold binders with reported antiviral activity.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.760042v1",
+      "score": 3,
+      "notes": "[TRACK:AB] - Monobody is an admitted route-P scaffold class; de novo scaffold-binder design is relevant to Phase-2 particle/cell arms and Track-B designed binders. Summary from title only (bioRxiv blocked full-text fetch); methods/affinities [UNRETRIEVED]."
+    },
+    {
+      "date": "2026-08-11",
+      "topic": "AAV / LNP delivery",
+      "source": "Sci Rep (PubMed)",
+      "title": "Shifting AAV9 tropism by binding moiety insertion enhances transduction of tumor cell lines and human glioblastoma explants",
+      "summary": "Inserting an EGFR-binding affibody or chlorotoxin peptide into tropism-reduced AAV9 capsids conferred receptor-dependent transduction that surpassed wild-type AAV9 and transduced patient-derived glioblastoma explants.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42581062/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:b] - Capsid-insertion retargeting requires vector engineering - the distinct status-quo approach Nautilus's non-covalent, works-on-unmodified-vector engager positions against; also a capsid insertion-tolerance data point. DOI 10.1038/s41598-026-62481-8."
+    },
+    {
+      "date": "2026-09-06",
+      "topic": "Binder engineering & structural characterization",
+      "source": "Adv Sci (PubMed)",
+      "title": "Antigen-Detected NMR for Minimal Epitope Engineering and Structure-Guided Selection of a NaV1.7-Selective Nanobody",
+      "summary": "Antigen-detected NMR combined with AlphaFold2 and a high-resolution x-ray antigen-nanobody structure enabled structure-guided selection of R4C8, a subtype-selective NaV1.7 nanobody binding an engineered minimal extracellular epitope.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42702812/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:STRUCTURE] - Antigen-detected NMR + AF2 + x-ray complex for structure-guided binder selection against minimal/membrane epitopes; method relevant to Nautilus's BLI/structural binder characterization (Track A go/no-go is BLI particle-arm binding). X-ray antigen-nanobody complex solved (PDB ID [UNRETRIEVED]). DOI 10.1002/advs.77611."
     }
   ]
 }
