@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03",
-  "total": 932,
+  "generated": "2026-12-04",
+  "total": 949,
   "articles": [
     {
       "date": "2024-07-01",
@@ -9321,6 +9321,176 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42702812/",
       "score": 3,
       "notes": "[TRACK:AB] [FLAG:STRUCTURE] - Antigen-detected NMR + AF2 + x-ray complex for structure-guided binder selection against minimal/membrane epitopes; method relevant to Nautilus's BLI/structural binder characterization (Track A go/no-go is BLI particle-arm binding). X-ray antigen-nanobody complex solved (PDB ID [UNRETRIEVED]). DOI 10.1002/advs.77611."
+    },
+    {
+      "date": "2026-12-03",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "Immunogenicity-aware profiling and redesign of de novo protein binders",
+      "summary": "A computational framework profiles and redesigns de novo protein binders to lower predicted HLA class I immunogenicity, finding predicted immunogenicity varies more between design models than between human reference populations across 345 binders.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770255v1",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:VERIFY] \u2014 developability/immunogenicity screen for de novo binders; relevant to Phase 2 binder design and protein-shaped target-search candidates. VERIFY 345-binder count and the models-vs-populations claim against source. bioRxiv posted ~2026-12-01."
+    },
+    {
+      "date": "2026-12-03",
+      "topic": "Competitive & adjacent landscape",
+      "source": "bioRxiv/PMC",
+      "title": "Biochemical selection on conserved glycans yields a cross-species AAV capsid for efficient panretinal intravitreal delivery (CReST)",
+      "summary": "A biochemical capsid-selection method (CReST) targeting conserved glycans produced a cross-species AAV capsid for efficient panretinal intravitreal delivery.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13803377/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:b] \u2014 capsid directed-evolution competitor (requires vector engineering); contrast point for the vector-agnostic unmodified-vector engager positioning. ~2026-11-18."
+    },
+    {
+      "date": "2026-12-03",
+      "topic": "Competitive & adjacent landscape",
+      "source": "arXiv",
+      "title": "AAVGen: Precision Engineering of Adeno-associated Viral Capsids for Renal Selective Targeting",
+      "summary": "A generative computational pipeline (AAVGen) engineers AAV capsid sequences for kidney-selective targeting.",
+      "url": "https://arxiv.org/abs/2602.18915",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:b] \u2014 generative capsid-engineering competitor category (vector engineering vs. Nautilus unmodified-vector engager). arXiv ~2026-02; not previously logged."
+    },
+    {
+      "date": "2026-12-03",
+      "topic": "Critical-reagent deficiency signals",
+      "source": "News/PLoS Biology",
+      "title": "Poorly validated research antibodies linked to millions of wasted samples (Biddle et al., PLoS Biology 2026)",
+      "summary": "A study (Biddle et al., PLoS Biology 24(10):e3003984) finds most studies using antibodies that failed independent validation report no validation evidence, estimating millions of animal and human tissue samples are at risk of waste.",
+      "url": "https://www.news-medical.net/news/20261006/Poorly-validated-research-antibodies-linked-to-millions-of-wasted-samples.aspx",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:DEFICIENCY;CANDIDATE;VERIFY] \u2014 named failure mode: widespread use of unvalidated/under-characterized (often polyclonal) research antibodies with no reported validation; supports the defined-recombinant-replacement-for-polyclonal theme. VERIFY sample counts (sources disagree: 8,064/4,424 vs >9,000/>5,000). PLoS Biology ~2026-10."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "Competitive & adjacent landscape",
+      "source": "bioRxiv",
+      "title": "CD7-targeted rAAV6/9 nanobody-fused hybrid capsid for lymphocyte gene delivery",
+      "summary": "A CD7-targeting rAAV uses a nanobody fused into a rationally chosen AAV6/9 chimeric capsid to redirect delivery to lymphocytes.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.02.26.707014v1",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:e] \u2014 Pub 2026-02-26 (preprint). Engineered-capsid nanobody-fusion retargeting that requires vector engineering \u2014 the competitor category our non-covalent, unmodified-vector engager is positioned against; useful contrast for the commercial story."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Structural basis of double-stranded RNA recognition by the J2 monoclonal antibody",
+      "summary": "A 2.85 \u00c5 co-crystal (PDB 9OJV) shows the J2 Fab tracking the dsRNA minor groove and recognizing a staggered 8-bp duplex.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41390480/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;STRUCTURE;VERIFY] \u2014 Nat Commun, pub 2025-12-13 (not recent). Directly informs register theme \"anti-dsRNA binder as J2 replacement\": a usable epitope/co-structure for a designed binder. STRUCTURE PDB 9OJV. VERIFY the 14-bp requirement and GC-sensitivity claims against source."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "GuideFlip: de novo design of flexible protein interactions via guided discrete flow matching",
+      "summary": "Co-designs sequence and structure; headline result is a nanobody against the active state of the \u03b21-adrenergic receptor with a confirming cryo-EM structure.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.09.27.754145v1",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:STRUCTURE;VERIFY] \u2014 Pub 2026-09-27 (preprint). De-novo binder capability (Phase 2) with a conformation-selective nanobody example. VERIFY reported 75% hit rate."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "Agent-guided de novo design of nanobody binders against a novel cancer target",
+      "summary": "An agent orchestrates RFantibody, IgGM and mBER to recommend hotspots and design nanobodies against a target lacking a prior experimental structure.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.04.13.717816v1",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:VERIFY] \u2014 Pub 2026-04-13 (preprint). Workflow template for Phase 2 de novo binders when no co-structure exists (relevant to novel particle-arm targets). VERIFY design-success figures."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "Critical reagents & analytical methods across modalities",
+      "source": "Waters (application note)",
+      "title": "Repeatability of Xevo charge-detection MS for empty/partial/full AAV capsid quantification",
+      "summary": "Vendor note reports relative-quantification stability across five consecutive days on a 1:1 empty/full AAV8 mixture by charge-detection MS.",
+      "url": "https://www.waters.com/content/dam/waters/en/app-notes/2026/720009683/720009683-en.pdf",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:VERIFY] \u2014 App note dated 2026-11-11. Analytical baseline for full-vs-empty AAV characterization; frames where a conformation-selective full/empty capsid binder would add orthogonal value. VERIFY repeatability figures (vendor-reported)."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "Critical-reagent deficiency signals",
+      "source": "MDPI Pharmaceutics",
+      "title": "Anti-PEG antibody avidity (backbone vs end-group) in mRNA-LNP vaccine recipients",
+      "summary": "Plasma from Spikevax recipients showed increased end-group AND backbone avidity and enhanced engagement of shorter PEG chains versus unvaccinated controls.",
+      "url": "https://www.mdpi.com/1999-4923/18/7/815",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;DEFICIENCY;VERIFY] \u2014 Pub 2026-06-30. Documented failure mode: \"end-group-specific\" anti-PEG reagents still bind the backbone and short-chain reactivity shifts with exposure \u2014 bears on theme \"anti-PEG binders with declared backbone vs end-group specificity.\" VERIFY avidity claims."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed (J Cheminform)",
+      "title": "RATAN-PBind: Retrieval-Augmented, Target-Aware Nomination of de novo protein binders within a characterized applicability domain",
+      "summary": "A gradient-boosted model ranks de novo binder candidates from composition and physicochemical descriptors to prioritize which to test when a target already has labelled candidates, with an explicit applicability domain.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133448/",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] - de-novo-binder candidate triage (Phase-2): a cheap ranking step to cut experimental burden; VERIFY any reported success-rate/enrichment figures. epub 2026-12-03."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed (Nat Mach Intell)",
+      "title": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion (ProDiT)",
+      "summary": "ProDiT, a multimodal sequence-plus-structure diffusion model trained on 128M proteins, generates novel proteins computationally predicted to preserve active-/binding-site motifs and can be conditioned on multiple functional states.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106816/",
+      "score": 4,
+      "notes": "[TRACK:A] [FLAG:STRUCTURE;VERIFY] - Phase-2 generative-design capability with multi-state/conformational conditioning relevant to de novo particle-arm binders; motif preservation is COMPUTATIONALLY predicted, not experimental binding - VERIFY. epub 2026-11-27."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed (J Med Chem)",
+      "title": "Design of High-Affinity Mini-Protein Drug Conjugates Targeting TROP2",
+      "summary": "Deep-learning-designed mini-protein binders against TROP2 (reported high specificity and thermal stability) were conjugated to a payload as an antibody-free alternative to monoclonal-antibody ADCs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43095987/",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:CANDIDATE;VERIFY] - de-novo mini-protein binder (Phase-2) used as a designed replacement for a mAb in a conjugate (Track-B designed-binder-as-reagent / ADC payload-class theme); TROP2 incidental; VERIFY affinity/stability figures. pub 2026-11-26."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed (J Nucl Med)",
+      "title": "HER2-Targeted Radiopharmaceutical Development by De Novo Protein Design",
+      "summary": "A de novo-designed protein binder was advanced into a HER2-targeted radiopharmaceutical, testing the feasibility of translating computationally designed binders into functional imaging/therapeutic scaffolds.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132515/",
+      "score": 4,
+      "notes": "[TRACK:A] [FLAG:VERIFY] - de-novo-design -> functional-binder translation exemplar (Phase-2 capability); HER2/radiopharma target incidental; VERIFY affinity/PK claims. epub 2026-12-03."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed (Eur J Nucl Med Mol Imaging)",
+      "title": "Clinical translation of an EphA2-targeted bicyclic peptide radiotracer for PET imaging of accessible EphA2 expression in solid tumors",
+      "summary": "A bicyclic peptide binder (68Ga-DOTA-WS1) against EphA2 was developed and clinically translated as a PET tracer for solid tumors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120162/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE;VERIFY] - route-M (bicyclic constrained-peptide) binder reaching the clinic as a defined targeting ligand; precedent for macrocycle binders as sequence-defined reagents; EphA2 incidental; VERIFY any affinity/dosimetry numbers. epub 2026-12-02."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed (Pharmaceutics)",
+      "title": "Evaluating the Generalizability of Machine Learning Models for Lipid Nanoparticle Physicochemical Properties",
+      "summary": "LightGBM models trained on 1092 LNP formulations predicted particle size, encapsulation efficiency and PDI only modestly (reported R^2 approx 0.40-0.43), documenting limited generalizability of current ML for LNP physicochemical prediction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43093788/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:VERIFY] - candid limits of ML LNP property prediction (supports NL's analytical 'see the deficiency' thesis); VERIFY the R^2 values and dataset (n=1092 from 63 studies, 2005-2025). epub 2026-11-20."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed (Int J Pharm)",
+      "title": "Coarse-grained molecular dynamics of AAV adsorption on ion-exchange chromatography surfaces",
+      "summary": "Coarse-grained (MARTINI) MD compared empty vs ssDNA-loaded full AAV8 capsid adsorption on anion-exchange resin across pH and temperature, revealing distinct association and stabilization mechanisms for empty vs full capsids.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110282/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;VERIFY] - empty-vs-full capsid surface/charge differences underpinning full/empty discrimination (register theme: conformation-selective full-vs-empty AAV binders); simulation only - VERIFY against empirical AEX data. epub 2026-11-28."
     }
   ]
 }
