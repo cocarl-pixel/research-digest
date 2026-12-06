@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04",
-  "total": 949,
+  "generated": "2026-12-06",
+  "total": 954,
   "articles": [
     {
       "date": "2024-07-01",
@@ -9491,6 +9491,56 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43110282/",
       "score": 3,
       "notes": "[TRACK:B] [FLAG:CANDIDATE;VERIFY] - empty-vs-full capsid surface/charge differences underpinning full/empty discrimination (register theme: conformation-selective full-vs-empty AAV binders); simulation only - VERIFY against empirical AEX data. epub 2026-11-28."
+    },
+    {
+      "date": "2026-11-25",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders",
+      "summary": "A cell-free protein synthesis plus ELISA platform screened 93 computationally designed beta-catenin minibinders in under three days, yielding two moderate-affinity leads that functioned as targeted degraders without affinity maturation.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768393v1",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] - Rapid cell-free (CFPS+ELISA) screen converting computational minibinder designs into validated binders in <3 days is directly relevant to the Phase-2 workflow for replacing unowned tool sequences (AAVX VHH, anti-PEG clone 3.3) with owned de novo particle/cell arms, and to Track-B designed-binder production. Reported lead affinities (299/335 nM) and ~80%/60% degradation are abstract-level claims [VERIFY]. Summary from abstract. DOI 10.64898/2026.11.22.768393."
+    },
+    {
+      "date": "2026-09-03",
+      "topic": "Binder engineering & structural characterization",
+      "source": "Mol Divers (PubMed)",
+      "title": "De novo generation and computational screening of dual-targeting short peptide inhibitors against PBP2b and PBP2x in drug-resistant Streptococcus pneumoniae",
+      "summary": "A de novo short-peptide binder pipeline (SPB-Seeker) combined AFDesign, RFdiffusion and BoltzGen generation with ESM2 embedding-based screening and MD/MM-PBSA to prioritize dual-target constrained peptides, with the lead adopting a cyclic-like bound conformation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42693314/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:MACROCYCLE;VERIFY] - Route-M (constrained/cyclic-like peptide) de novo design pipeline combining three generative models + ESM2 screening; method-relevant to Phase-2 binder design and the macrocycle search route widened 2026-09-16. All-in-silico, no experimental validation; binding free energies (e.g. -74 kcal/mol MM-GBSA) are computational predictions [VERIFY]. Older item (epub 2026-09-03), new to feed. According to PubMed; DOI 10.1007/s11030-026-11714-z."
+    },
+    {
+      "date": "2026-11-26",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "Protein docking on DNA surfaces using de novo designed binders",
+      "summary": "A small de novo protein that binds a six-base-pair duplex face was adapted into a genetically encoded surface adapter, with design rules for linker/site spacing that tune tandem-dimer affinity and preserve sensitivity to DNA-origami ligand spacing when docking proteins onto DNA-functionalized particles.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.762404v1",
+      "score": 3,
+      "notes": "[TRACK:AB] - Modular de novo binder used as a bridging adapter to position proteins on particle/origami surfaces with retained ligand-spacing sensitivity - conceptually adjacent to the engager's modular bridging and to the Track-B 'count ligands displayed on a targeted particle' theme. Note: bridging here is genetically encoded (fusion), not a non-covalent drop-in reagent. Summary from abstract. DOI 10.64898/2026.11.25.762404."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "AAV / LNP delivery",
+      "source": "Neurosci Bull (PubMed)",
+      "title": "Developing Glial-Tropic AAV Vectors for Enhanced Gene Delivery to Inner Ear Supporting Cells",
+      "summary": "Two engineered AAV-DJ variants (Aud001, Aud002) displaying cell-penetrating peptides on the capsid achieved efficient supporting-cell transduction in neonatal and adult mouse cochlea.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137926/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:b] - Capsid engineering by peptide display requires vector engineering - the distinct status-quo category Nautilus's non-covalent, works-on-unmodified-vector engager positions against; also a capsid-insertion/display tolerance data point. According to PubMed; DOI 10.1007/s12264-026-01750-y."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PLoS Pathog (PubMed)",
+      "title": "Broad-spectrum neutralization of C. difficile toxin B via structure-guided engineering of receptor-decoy antibody",
+      "summary": "A cryo-EM structure of C. difficile TcdB2 bound to a CSPG4 receptor fragment guided engineering of a tri-specific receptor-decoy antibody (CSPG4- and FZD-derived binding domains plus a pore-blocking nanobody) reported to neutralize all 12 TcdB subtypes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138409/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:STRUCTURE;VERIFY] - Structure-guided engineering of a multispecific/receptor-decoy format incorporating a nanobody module, validated by a cryo-EM complex; relevant to Nautilus's binder engineering and structural/BLI characterization capability. Sub-picomolar affinity claim [VERIFY]; cryo-EM TcdB2-CSPG4 complex (PDB ID [UNRETRIEVED]). According to PubMed; DOI 10.1371/journal.ppat.1014848."
     }
   ]
 }
