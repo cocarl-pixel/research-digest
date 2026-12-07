@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06",
-  "total": 954,
+  "generated": "2026-12-07",
+  "total": 966,
   "articles": [
     {
       "date": "2024-07-01",
@@ -9541,6 +9541,126 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43138409/",
       "score": 3,
       "notes": "[TRACK:AB] [FLAG:STRUCTURE;VERIFY] - Structure-guided engineering of a multispecific/receptor-decoy format incorporating a nanobody module, validated by a cryo-EM complex; relevant to Nautilus's binder engineering and structural/BLI characterization capability. Sub-picomolar affinity claim [VERIFY]; cryo-EM TcdB2-CSPG4 complex (PDB ID [UNRETRIEVED]). According to PubMed; DOI 10.1371/journal.ppat.1014848."
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "Competitive & adjacent landscape",
+      "source": "Business Wire / Morningstar",
+      "title": "VectorY Therapeutics raises \u20ac74.5M ($83.5M) to advance AAV-delivered intracellular antibody pipeline",
+      "summary": "Amsterdam-based VectorY closed a \u20ac74.5M round to advance one-time AAV delivery of intrabodies to the CNS for ALS and other neurodegenerative diseases.",
+      "url": "https://www.morningstar.com/news/business-wire/20261111459710/vectory-therapeutics-raises-745-million-835-million-to-advance-clinical-and-preclinical-neurodegenerative-disease-pipeline",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:e;VERIFY] - receptor-targeting/CNS AAV delivery payload company (adjacent landscape, not a vector-agnostic reagent competitor); VERIFY funding figure against primary release. (pub 2026-11-11)"
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "Regulatory / FDA",
+      "source": "DLA Piper (analysis of FDA final guidance)",
+      "title": "FDA finalizes Potency Assurance guidance for cellular and gene therapy products",
+      "summary": "FDA finalized its Potency Assurance guidance for CGT products, replacing the 2011 potency guidance with a risk-based potency assurance strategy that explicitly supports new approach methodologies and computational methods.",
+      "url": "https://www.dlapiper.com/en/insights/publications/2026/11/fda-finalizes-potency-assurance-guidance-for-cellular-and-gene-therapy-products",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] - sets CMC potency and critical-reagent expectations that bear on assay/reagent choices for both tracks; sources disagree on exact finalization date (Nov 2 vs 3) and note a Dec 10 2026 FDA webinar - VERIFY dates against the primary FDA guidance. (pub 2026-11-03)"
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "Critical reagents & analytical methods",
+      "source": "Pharmaceutical Technology (Anemocyte interview)",
+      "title": "LC-MS positioned as gold standard for mRNA Cap0/Cap1 discrimination; CE and enzymatic assays cannot resolve cap structures",
+      "summary": "A trade interview argues LC-MS resolves Cap0, Cap1 and uncapped mRNA, while capillary electrophoresis cannot resolve a single methyl group and standard enzymatic assays report only capped-vs-uncapped.",
+      "url": "https://www.pharmtech.com/view/analytics-and-upstream-process-design-for-mrna-synthesis",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;DEFICIENCY] - register theme: Cap0/Cap1 discrimination for mRNA capping; named deficiency - CE cannot distinguish Cap0 from Cap1 (single methyl) and enzymatic assays cannot discriminate the two capped structures. Trade interview, not peer-reviewed. (pub 2026-11-20)"
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "Critical-reagent deficiency signals",
+      "source": "NIST",
+      "title": "NIST launches AAV9 interlaboratory study after finding commercial capsid-titer ELISA kits and calibrants give highly variable results",
+      "summary": "NIST announced an interlaboratory study to improve accuracy and precision of AAV9 capsid-titer measurement, citing that current commercial ELISA kits and calibrants produce highly variable cross-lab results.",
+      "url": "https://www.nist.gov/news-events/news/2026/07/viral-vector-interlab-study-looks-improve-accuracy-and-precision-aav9",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:DEFICIENCY;CANDIDATE;VERIFY] - named deficiency: commercial AAV9 capsid-titer ELISA kits/calibrants highly variable across labs; register theme: pan-serotype AAV capsid-titer reference binder/reagent. Date is month-only (~2026-07) - VERIFY exact date; older item logged as deficiency background. (pub 2026-07 (month-only))"
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "Competitive & adjacent landscape",
+      "source": "PackGene (aggregating NEB/Mammoth release)",
+      "title": "New England Biolabs to manufacture and distribute Mammoth Biosciences' CRISPR enzyme MB-CasFire as an RUO detection reagent",
+      "summary": "NEB and Mammoth signed a deal for NEB to manufacture and distribute Mammoth's CRISPR enzyme (MB-CasFire) as a research/diagnostics detection reagent.",
+      "url": "https://www.packgene.com/?p=9721",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:COMPETITOR:f;IP;VERIFY] - reagent-platform/commercial-ligand business-model precedent (manufacture-and-distribute licensing of a defined RUO reagent); diagnostics-focused so adjacency is indirect. VERIFY against primary NEB/Mammoth release (source is an aggregator). (pub 2026-11-10)"
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "Critical-reagent deficiency signals",
+      "source": "Beilstein Journal of Nanotechnology",
+      "title": "Serum type and heat-inactivation change ApoE-mediated LNP uptake, rescued by recombinant ApoE3",
+      "summary": "A study found heat-inactivating fetal calf serum reduced ApoE-mediated uptake of MC3 LNPs and that adding recombinant ApoE3 restored uptake, while noting many LNP studies do not report serum type.",
+      "url": "https://www.beilstein-journals.org/bjnano/content/pdf/2190-4286-16-57.pdf",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:DEFICIENCY;CANDIDATE;VERIFY] - named deficiency: serum lot/type and heat-inactivation are uncontrolled variables in LNP potency assays; register themes: defined lot-controllable serum replacement in LNP potency assays and ApoE variants with defined stable activity. Date month-only (~2025-05) - VERIFY; older item. (pub 2025-05 (month-only))"
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "AAV / LNP delivery",
+      "source": "Endpoints News",
+      "title": "New details about gene therapy death raise questions about brain-targeting viruses",
+      "summary": "New findings on a pediatric death in a brain-targeting AAV gene therapy trial report the vector lodged in brain blood-vessel cells and caused fatal swelling, raising safety questions for engineered brain-tropic capsids.",
+      "url": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
+      "score": 4,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:b;VERIFY] - a safety setback for an engineered brain-tropic capsid peer (capsid-engineering category) underscores delivery risk and bears on the engager's no-vector-engineering positioning; details are from news coverage, confirm against the NEJM primary source. (pub 2026-12-04; full text not retrievable - client error on fetch)"
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "Binder engineering & structural characterization",
+      "source": "Chemical Science (RSC)",
+      "title": "Design of permeability-optimized target-binding macrocycles via direct preference optimization",
+      "summary": "A diffusion framework (CycDiff-DPO) designs target-binding macrocyclic peptides while co-optimizing predicted membrane permeability, ranking sampled candidates with a Caco-2 permeability predictor.",
+      "url": "https://pubs.rsc.org/en/content/articlelanding/2026/sc/d6sc01722c",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE] - route-M (macrocycle) design capability relevant to the buildable-binder gate widened on 2026-09-16 to admit synthetic macrocycles. (pub 2026, exact date UNRETRIEVED - VERIFY)"
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "Competitive & adjacent landscape",
+      "source": "BioSpace",
+      "title": "Dyno Therapeutics Unveils In Vivo Genetic Payload Screening Service and Lambda-1 Capsid World Model at GATC 2026",
+      "summary": "Dyno Therapeutics launched an in vivo genetic-payload screening service and a 'Lambda-1' capsid world model, expanding its AI-driven capsid-engineering gene-delivery toolkit.",
+      "url": "https://www.biospace.com/press-releases/dyno-therapeutics-unveils-in-vivo-genetic-payload-screening-service-and-lambda-1-capsid-world-model-expanding-ai-powered-gene-delivery-tools-at-gatc-2026",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:b] - a named capsid-engineering/directed-evolution competitor extends AI vector tooling; a distinct category from the engager because it requires vector engineering. (pub ~2026-11, ~18 days old - VERIFY date)"
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "Regulatory / FDA",
+      "source": "AABB",
+      "title": "Regulatory Update: FDA Finalizes Potency Assurance Guidance for Cellular and Gene Therapy Products",
+      "summary": "The FDA finalized its Potency Assurance for Cellular and Gene Therapy Products guidance (released Nov 2, 2026), setting premarket CMC expectations including at least one qualified physicochemical assay or bioassay for lot release in higher-risk studies.",
+      "url": "https://www.aabb.org/news-resources/news/article/2026/11/04/regulatory-update--fda-finalizes-potency-assurance-guidance-for-cellular-and-gene-therapy-products",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:VERIFY] - final CGT potency guidance frames CMC/lot-release and potency-assay expectations relevant to critical-reagent evidence; an FDA webinar is scheduled 2026-12-10; confirm any critical-reagent specifics against the guidance text. (pub 2026-11-04)"
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "Competitive & adjacent landscape",
+      "source": "Drug Discovery News",
+      "title": "Five gene therapy deals that defined 2026",
+      "summary": "A year-end roundup of the gene therapy deals that shaped 2026, including large in vivo gene-delivery acquisitions.",
+      "url": "https://www.drugdiscoverynews.com/five-gene-therapy-deals-that-defined-2026-17654",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:d;VERIFY] - landscape/competitive intel on in-vivo delivery dealmaking (e.g. a reported large Lilly-Kelonia in-vivo delivery acquisition); deal figures are secondary and must be VERIFIED. (2026 year-end roundup)"
+    },
+    {
+      "date": "2026-11-27",
+      "topic": "AI/ML in protein design",
+      "source": "J Chem Inf Model",
+      "title": "Deciphering Antigen-Antibody Interactions via Geometric Graph Representations and Transfer Learning",
+      "summary": "GALA, a structure-aware protein language model with geometric graph learning, predicts antibody-specific epitopes and antigen-antibody binding affinity and reranks docked complexes, reportedly surpassing AlphaFold3 and docking-based scoring.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125335/",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] - epitope + binding-affinity predictor relevant to Phase 2 de novo binder design and the BLI particle-arm binding readout; claims to surpass AlphaFold3 and docking-based affinity scoring (quantitative claims unverified - check source). DOI 10.1021/acs.jcim.6c02176"
     }
   ]
 }
