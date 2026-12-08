@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07",
-  "total": 966,
+  "generated": "2026-12-08",
+  "total": 972,
   "articles": [
     {
       "date": "2024-07-01",
@@ -9661,6 +9661,66 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43125335/",
       "score": 4,
       "notes": "[TRACK:AB] [FLAG:VERIFY] - epitope + binding-affinity predictor relevant to Phase 2 de novo binder design and the BLI particle-arm binding readout; claims to surpass AlphaFold3 and docking-based affinity scoring (quantitative claims unverified - check source). DOI 10.1021/acs.jcim.6c02176"
+    },
+    {
+      "date": "2026-12-08",
+      "topic": "AAV / LNP delivery",
+      "source": "Molecular Brain (PMC12859846)",
+      "title": "Mosaic AAV capsid from co-packaged PHP.eB/PHP.S Rep-Cap enables dual CNS and PNS transduction with reduced liver off-target",
+      "summary": "Co-packaging two engineered Rep/Cap plasmids yields a single mosaic capsid that transduces both CNS and PNS while lowering liver off-target vs either parent vector.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12859846",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:b] \u2014 Mosaic co-packaging is a capsid-engineering route (distinct from our vector-agnostic non-covalent engager); useful as background on the tropism/retargeting status quo the engager competes with. Dec 2025."
+    },
+    {
+      "date": "2026-12-08",
+      "topic": "Binder engineering & structural characterization",
+      "source": "Nature Communications (PMC12643943)",
+      "title": "Accurate de novo design of high-affinity protein-binding macrocycles using deep learning",
+      "summary": "An RFdiffusion-based pipeline designs cyclic-peptide binders de novo, with a binder reported below 10 nM Kd for one target.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643943/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE;VERIFY] \u2014 Method for designing sequence-defined macrocyclic binders de novo, directly on the route-M buildable path for critical-reagent targets. Kd <10 nM claim [VERIFY]."
+    },
+    {
+      "date": "2026-12-08",
+      "topic": "Critical reagents & analytical methods across modalities",
+      "source": "Waters (application note 720009683, 2026)",
+      "title": "Xevo charge-detection MS quantifies empty, partially filled, full and overfilled AAV8 capsids",
+      "summary": "A vendor application note reports CDMS quantification of AAV8 capsid fill states with day-to-day repeatability over five days on a 1:1 empty/full mixture.",
+      "url": "https://www.waters.com/content/dam/waters/en/app-notes/2026/720009683/720009683-de.pdf",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:VERIFY] \u2014 Full/empty AAV capsid characterization method; relevant to the 'conformation-selective full-vs-empty capsid binder' register theme as the incumbent instrument method a defined binder reagent would compete with/complement. Vendor data [VERIFY]. 2026."
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "Critical-reagent deficiency signals",
+      "source": "PLoS ONE",
+      "title": "Fc-dependent tissue staining by IgG4-format reagents: Mechanistic controls and implications for immunohistochemistry",
+      "summary": "Antigen-irrelevant IgG4-format antibody reagents produce reproducible, spatially organized IHC staining through an Fc-mediated interaction with tissue-bound immunoglobulins (notably IgG1), a previously unrecognized false-positive source misread as antigen-specific binding.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123835/",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:DEFICIENCY;VERIFY] - Named failure mode: IgG4-isotype antibody reagents give antigen-independent, Fc-dependent IHC staining (IgG4-Fc binds immobilized IgG1), mistaken for specificity; reinforces the thesis case for sequence-defined recombinant reagents and strict isotype/fragment controls in antibody-reagent validation. DOI 10.1371/journal.pone.0362935."
+    },
+    {
+      "date": "2026-11-23",
+      "topic": "Binder engineering & structural characterization",
+      "source": "Anal Bioanal Chem",
+      "title": "Matching the binder to the transducer: structural and interfacial determinants of electrochemical biosensors",
+      "summary": "Review comparing engineered recognition elements (scFv/Fab, VHH nanobodies, and non-Ig scaffolds such as DARPins, Affimers, monobodies, Affibodies, Anticalins) against antibodies and aptamers for electrochemical biosensing, proposing a framework that matches binder architecture and immobilization geometry to the transduction mechanism and flags where claimed structural advantages lack direct electrochemical evidence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43069009/",
+      "score": 3,
+      "notes": "[TRACK:B] - Route-P scaffold-selection guidance for a designed binder used as a detection reagent; the 'is the structural advantage actually evidenced' lens is directly useful when choosing a binder class per analytical readout. Review, epub 2026-11-23. DOI 10.1007/s00216-026-06924-1."
+    },
+    {
+      "date": "2026-11-30",
+      "topic": "AAV / LNP delivery",
+      "source": "Biomater Adv",
+      "title": "PMPC-functionalized LNP as a promising alternative to PEGylated formulation for nucleic acid delivery",
+      "summary": "Replacing PEG-lipid with zwitterionic PMPC-lipid in a four-component LNP avoided anti-PEG-antibody-driven complement activation on repeat dosing while maintaining delivery, documenting the anti-PEG immunogenicity failure mode of PEGylated LNPs and a non-PEG alternative.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142843/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:DEFICIENCY;VERIFY] - Named failure mode: pre-existing anti-PEG antibodies activate complement on repeat LNP dosing (safety/ABC liability), the deficiency behind the anti-PEG register theme; PMPC-lipid offered as a non-immunogenic PEG replacement. In-vivo mouse MASLD model. DOI 10.1016/j.bioadv.2026.215344."
     }
   ]
 }
