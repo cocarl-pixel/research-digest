@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08",
-  "total": 972,
+  "generated": "2026-12-09",
+  "total": 978,
   "articles": [
     {
       "date": "2024-07-01",
@@ -9721,6 +9721,66 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43142843/",
       "score": 3,
       "notes": "[TRACK:AB] [FLAG:DEFICIENCY;VERIFY] - Named failure mode: pre-existing anti-PEG antibodies activate complement on repeat LNP dosing (safety/ABC liability), the deficiency behind the anti-PEG register theme; PMPC-lipid offered as a non-immunogenic PEG replacement. In-vivo mouse MASLD model. DOI 10.1016/j.bioadv.2026.215344."
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed (FASEB J)",
+      "title": "Nanobody Recognition of a Neisseria gonorrhoeae Vaccine Candidate Uncouples Mimetic Binding From Native Lipooligosaccharide Recognition",
+      "summary": "Crystal structure of a nanobody-peptide-mimetic complex shows the selected nanobody binds the mimetic but fails to recognize the native LOS epitope, exposing the fidelity gap in single-binder selection against surrogate antigens.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128251/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:STRUCTURE] - VHH co-crystal (X-ray); cautionary example that a binder selected on a surrogate/mimetic can miss the native target - relevant to binder-selection QC for defined critical-reagent binders. DOI 10.1096/fj.202602629R."
+    },
+    {
+      "date": "2026-10-07",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed (Methods Enzymol)",
+      "title": "AI-based prediction and engineering of protein complexes",
+      "summary": "Review of AI methods for PPI prediction, complex modeling and de novo binder design, with a worked PD-L1 binder-design workflow using RFdiffusion3 and an explicit separation of computational vs experimental evidence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119558/",
+      "score": 3,
+      "notes": "[TRACK:AB] - background on the Phase-2 de-novo-binder stack (RFdiffusion3 workflow) and on design->validation evidence standards. Review, epub 2026-10-07. DOI 10.1016/bs.mie.2026.09.056."
+    },
+    {
+      "date": "2026-12-08",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed (Small)",
+      "title": "Surface Ligands on Lipid Nanoparticles Alter mRNA Expression and Humoral Responses",
+      "summary": "Surface-ligand chemistry on SM-102 LNPs measurably changes in vivo mRNA expression and antibody responses even with an unchanged core lipid composition.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152468/",
+      "score": 3,
+      "notes": "[TRACK:AB] - ligand identity on a particle surface changes behavior; supports the Track-B theme of characterizing/quantifying ligands displayed on a targeted particle. DOI 10.1002/smll.76789."
+    },
+    {
+      "date": "2026-12-08",
+      "topic": "Biotools & research tools",
+      "source": "PubMed (Lab Chip)",
+      "title": "COMPLX: an autonomous robotic-microfluidic platform for combinatorial access to a million-scale lipid nanoparticle formulation space",
+      "summary": "An autonomous robotic-microfluidic platform screens LNP formulations across a roughly million-scale compositional space, far beyond the ~10^2 libraries of fixed-component microfluidic mixing.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150858/",
+      "score": 3,
+      "notes": "[TRACK:A] - high-throughput LNP-formulation discovery tooling; context for how formulation-engineering competitors scale screening (the LNP-reformulation approach the engager positions against). DOI 10.1039/d6lc00791k."
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed (J Control Release)",
+      "title": "Receptor-directed lysosome-targeting lipid nanoparticles enable accelerated mRNA delivery and enhanced cancer vaccine efficacy",
+      "summary": "LNPs conjugated with mannose-6-phosphate glycans engage CI-MPR trafficking to improve endosomal escape and cytosolic mRNA delivery - receptor-directed delivery achieved by reformulating the particle.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148862/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:e] - receptor-targeted delivery requiring particle modification (glycan-conjugated cholesterol), the status-quo engineer-the-particle approach NL positions against; also bears on endosomal-escape framing. DOI 10.1016/j.jconrel.2026.115618."
+    },
+    {
+      "date": "2026-05-20",
+      "topic": "Competitive & adjacent landscape",
+      "source": "Business Wire (Vyriad)",
+      "title": "Vyriad Launches G-Link, A Modular Platform Advancing T-Cell-Targeted Lentiviral Vector Delivery for In Vivo and Ex Vivo Applications",
+      "summary": "G-Link is a plug-and-play trimeric protein adaptor that binds VSV-G on unmodified (wild-type) VSV-G-pseudotyped lentivirus, masks native LDLR tropism and redirects the vector to CD3+ T cells, releasing in the endosome to permit fusion.",
+      "url": "https://www.businesswire.com/news/home/20260520542438/en/Vyriad-Launches-G-Link-A-Modular-Platform-Advancing-T-Cell-Targeted-Lentiviral-Vector-Delivery-for-In-Vivo-and-Ex-Vivo-Applications",
+      "score": 4,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:e;COMPETITOR:f;IP;VERIFY] - closest commercial analog to the Particle Engager: a non-covalent modular adaptor bridging an UNMODIFIED vector to a target-cell receptor (no vector reengineering), sold as a drop-in reagent. Direct competitive/FTO relevance to the works-on-unmodified-vectors claim. NB: May-2026 launch newly surfaced to the feed - background, not breaking news; vendor-claimed mechanism."
     }
   ]
 }
