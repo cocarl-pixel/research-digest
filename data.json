@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09",
-  "total": 978,
+  "generated": "2026-12-10",
+  "total": 987,
   "articles": [
     {
       "date": "2024-07-01",
@@ -9781,6 +9781,96 @@
       "url": "https://www.businesswire.com/news/home/20260520542438/en/Vyriad-Launches-G-Link-A-Modular-Platform-Advancing-T-Cell-Targeted-Lentiviral-Vector-Delivery-for-In-Vivo-and-Ex-Vivo-Applications",
       "score": 4,
       "notes": "[TRACK:A] [FLAG:COMPETITOR:e;COMPETITOR:f;IP;VERIFY] - closest commercial analog to the Particle Engager: a non-covalent modular adaptor bridging an UNMODIFIED vector to a target-cell receptor (no vector reengineering), sold as a drop-in reagent. Direct competitive/FTO relevance to the works-on-unmodified-vectors claim. NB: May-2026 launch newly surfaced to the feed - background, not breaking news; vendor-claimed mechanism."
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "AI/ML in protein design",
+      "source": "arXiv",
+      "title": "ProteoCraft: Protein Design as Proposal-Verification Search",
+      "summary": "A tree-search de novo binder-design framework that uses truncated-diffusion gradients as proposals and full ESMFold2 inference as a verifier; prospective wet-lab validation reported an 82.9% binding hit rate for PD-L1 miniproteins (best K_D 0.879 nM) and a confirmed de novo IFNAR2 VHH.",
+      "url": "https://arxiv.org/abs/2611.03963",
+      "score": 4,
+      "notes": "[TRACK:A] [FLAG:VERIFY] \u2014 Nov 2026 preprint; directly relevant to Phase 2 de novo binder design and the BLI particle-arm go/no-go. The method designs VHHs as well as miniproteins, the exact capability needed to replace the unowned literature tool binders (AAVX VHH) with owned de novo binders. VERIFY: 82.9% hit rate and K_D 0.879 nM / 153 nM are preprint claims, not yet peer reviewed."
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "Regulatory / FDA",
+      "source": "FDA",
+      "title": "FDA webinar (Dec 10, 2026): implementing the final Potency Assurance guidance for cellular and gene therapy products",
+      "summary": "FDA's Office of Therapeutic Products will host a Dec 10, 2026 webinar to help manufacturers implement the final Potency Assurance guidance, which recommends controlling raw-material/reagent variability and confirming each batch's biological activity across the product lifecycle.",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/otp-guidance-webinar-potency-assurance-cellular-and-gene-therapy-products-12102026",
+      "score": 3,
+      "notes": "[TRACK:AB] \u2014 Implementation event for the final potency guidance (guidance itself already logged Nov 2026). The guidance explicitly calls out controls for variability in raw materials, i.e. critical reagents, which bears on Track B themes (serum-free LNP potency, cell-based potency reagents) and on Track A product potency."
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed",
+      "title": "A Hybrid Physics-Deep Learning Framework for Combinatorial De Novo Design of Small-Molecule Binding Proteins",
+      "summary": "A hybrid physics / deep-learning method for de novo design of proteins that bind small-molecule targets; the authors report that 4 of 26 designs bound two chemically similar steroids.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42039485/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;VERIFY] \u2014 CANDIDATE: a sequence-defined (route-P) protein binder against small-molecule targets, bearing on the ADC payload-class binder theme (payloads are small molecules) and small-molecule analyte reagents. VERIFY: the 4/26 success figure is from the search-surfaced abstract; the PubMed page could not be fetched this run to confirm against the paper."
+    },
+    {
+      "date": "2026-12-10 00:00:00",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "Integrin-independent Tie2 activation using de novo designed proteins",
+      "summary": "RFdiffusion was used to design de novo proteins that activate the Angiopoietin-Tie2 pathway independently of alpha5beta1 integrin, a de novo binder-design campaign against a signaling receptor.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43100255/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] \u2014 RFdiffusion de novo binder campaign, directly the Phase-2 de novo binder capability; preprint originally posted ~mid-2026 so treat as capability background not fresh news; any affinity/activity figures need source check."
+    },
+    {
+      "date": "2026-12-10 00:00:00",
+      "topic": "Critical reagents & analytical methods",
+      "source": "Talanta",
+      "title": "A dual-digestion LC-MS/MS strategy for quantitative assessment of mRNA capping efficiency and residual cap analogs",
+      "summary": "An LC-MS/MS method using dual enzymatic digestion quantifies mRNA 5'-cap capping efficiency and residual synthetic cap-analog reagents as critical quality attributes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159780/",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE] \u2014 bears on the mRNA capping / Cap0-vs-Cap1 analytics register theme; defines the CQA a sequence-defined capping-discrimination binder would target (this method is LC-MS, not a binder)."
+    },
+    {
+      "date": "2026-12-10 00:00:00",
+      "topic": "Binder engineering & structural characterization",
+      "source": "mAbs",
+      "title": "Fragmentation of a bispecific antibody: mechanistic investigation and mitigation strategies for industrial formulation development",
+      "summary": "Mechanistic characterization of proteolytic fragmentation in a bispecific antibody and formulation strategies to mitigate it, relevant to multidomain protein developability.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136181/",
+      "score": 3,
+      "notes": "[TRACK:A] \u2014 the Particle+Linker+Cell engager is itself a multidomain bispecific; documents fragmentation as a developability/stability failure mode to design the construct against."
+    },
+    {
+      "date": "2026-12-10 00:00:00",
+      "topic": "AAV / LNP delivery",
+      "source": "RSC Pharmaceutics",
+      "title": "Impact of high PEG-lipid density on particle size and transfection efficiency of lipid nanoparticles: an in vitro and in vivo evaluation",
+      "summary": "Varying PEG-lipid density in LNPs changed particle size and transfection efficiency, linking the amount of surface PEG displayed to delivery performance.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129723/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:CANDIDATE] \u2014 PEG surface density bears on the anti-PEG engager arm (lit tool clone 3.3) and on a 'count ligands/PEG displayed on a targeted particle' reagent; informs anti-PEG backbone-vs-end-group specificity."
+    },
+    {
+      "date": "2026-12-10 00:00:00",
+      "topic": "AI/ML in protein design",
+      "source": "ACS Omega",
+      "title": "TRACE-Net: A Physics-Inspired Geometric Deep Learning Framework for Antibody-Antigen Docking Ranking",
+      "summary": "A geometric deep-learning scoring framework ranks antibody-antigen docking poses to discriminate near-native complexes from large decoy pools.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101341/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 pose-ranking / scoring method relevant to de novo binder design developability and epitope-pose selection (Track B binder-engineering capability)."
+    },
+    {
+      "date": "2026-12-10 00:00:00",
+      "topic": "Binder engineering & structural characterization",
+      "source": "Frontiers in Immunology",
+      "title": "Camelid heavy-chain antibodies as a structural and genetic blueprint for next-generation nanobody therapeutics",
+      "summary": "Review of camelid heavy-chain-only antibody structure and genetics as a design blueprint for engineering next-generation nanobody (VHH) therapeutics.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43141604/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:STRUCTURE] \u2014 structural/genetic background for VHH binder engineering (the AAVX VHH particle arm and de novo VHH binders)."
     }
   ]
 }
