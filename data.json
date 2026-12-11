@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10",
-  "total": 987,
+  "generated": "2026-12-11",
+  "total": 993,
   "articles": [
     {
       "date": "2024-07-01",
@@ -9871,6 +9871,66 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43141604/",
       "score": 3,
       "notes": "[TRACK:AB] [FLAG:STRUCTURE] \u2014 structural/genetic background for VHH binder engineering (the AAVX VHH particle arm and de novo VHH binders)."
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "Binder engineering & structural characterization",
+      "source": "bioRxiv (posted 2026-08-22)",
+      "title": "De novo Design of Macrocyclic Molecular Glues",
+      "summary": "EvoBind-multimer designs cyclic-peptide molecular glues that simultaneously bind two target proteins from their sequences alone, demonstrated on VHL-KRAS and VHL-BRD4.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.08.21.746227v1",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE] - route-M capability for the platform target search: sequence-defined macrocyclic binders designed de novo from target sequence. Preprint dated 2026-08-22 (outside the recency window); surfaced because it was not yet in the feed."
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "Competitive & adjacent landscape",
+      "source": "BusinessWire (2026-04-08)",
+      "title": "Dyno Therapeutics Announces Capsid License Exercised by Astellas for Skeletal Muscle Targeted Gene Delivery",
+      "summary": "Astellas exercised an option on Dyno's AI-designed muscle-targeting AAV capsid for a stated $15M license fee, which Dyno frames as the first AI-designed AAV capsid licensed for both CNS and muscle gene therapy.",
+      "url": "https://www.businesswire.com/news/home/20260408079855/en/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:b; IP; VERIFY] - capsid-engineering competitor category (requires vector engineering, distinct from Nautilus Logic's drop-in unmodified-vector reagent); validates commercial demand for AI-designed delivery. $15M fee is a company-stated figure to verify. Announcement dated 2026-04-08."
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "Biotools & research tools",
+      "source": "Benchling Release Notes (Volume 6, 2026)",
+      "title": "Benchling Release Notes Volume 6, 2026 - AI hypothesis-generation and protocol/condition skills",
+      "summary": "Benchling's latest release adds AI skills that generate hypotheses and suggest experiment conditions and draft protocols inside the ELN, building on a tenant-admin MCP server option introduced the prior volume.",
+      "url": "https://help.benchling.com/hc/en-us/articles/47921966961933-Release-Notes-Volume-6-2026",
+      "score": 3,
+      "notes": "[TRACK:B] - relevant to the planned Benchling migration: new in-ELN AI/agent and MCP-server capabilities for the platform the company intends to adopt. Rolling release-notes page; individual item dates not independently verified."
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed (RSC Adv)",
+      "title": "Ouroboros-inspired route to macrocyclic peptides",
+      "summary": "A solid-phase route using an oxime-ester linkage drives head-to-tail cyclization-cleavage of macrocyclic peptides across 15- to 27-membered rings with low oligomerization.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163338/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE] \u2014 route-M enabling chemistry: broadens the synthetic toolkit for constrained/macrocyclic-peptide binders (the admitted route-M class for the Track B target search). VERIFY cyclization yields up to 71% / 15-27-membered rings. DOI 10.1039/d6ra08050b."
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed (J Bioinform Comput Biol)",
+      "title": "Homology leakage inflates performance on a protein functional-class benchmark",
+      "summary": "Re-evaluating a PDB-derived functional-class benchmark, a nearest-neighbor label-copier matched learned models under random splits and ESM-2's edge largely vanished once homologous sequences were held apart, because almost every benchmark sequence has a close match in the model's pretraining database.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154603/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:DEFICIENCY;VERIFY] \u2014 named failure mode: homology and pretraining-data leakage inflate ESM-2/pLM benchmark scores, so random-split performance overstates generalization \u2014 a tooling-reliability caution for Phase-2 de-novo-binder ML (pairs with RATAN-PBind, the Boltz-campaign audit and 'Representation over Architecture'). VERIFY 86.5% with a >30%-identical train seq / ~2/3 macro-F1 loss. DOI 10.1142/S0219720026500174."
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "Critical reagents & analytical methods across modalities",
+      "source": "PubMed (Anal Chem)",
+      "title": "Digital Membrane Chromatography Purifies Biologically Active Antibodies from Complex Molecule Mixtures for Direct Infusion Mass Spectrometry of Intact Proteins",
+      "summary": "A Protein A digital membrane chromatography method using electrically driven elution captured a monoclonal antibody from cell-culture medium under mild conditions compatible with direct-infusion intact-protein MS while preserving binding function.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164113/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Protein A-based capture plus intact-protein MS analytical method; moderately applicable background to the Protein-A-reagent / residual-Protein-A register theme and to pairing a defined capture reagent with MS characterization. DOI 10.1021/acs.analchem.6c07003."
     }
   ]
 }
