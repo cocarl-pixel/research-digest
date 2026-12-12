@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11",
-  "total": 993,
+  "generated": "2026-12-12",
+  "total": 1001,
   "articles": [
     {
       "date": "2024-07-01",
@@ -9931,6 +9931,86 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43164113/",
       "score": 3,
       "notes": "[TRACK:B] \u2014 Protein A-based capture plus intact-protein MS analytical method; moderately applicable background to the Protein-A-reagent / residual-Protein-A register theme and to pairing a defined capture reagent with MS characterization. DOI 10.1021/acs.analchem.6c07003."
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "Adeno-Associated Virus Gene Delivery to Hard-to-Transduce Tissues: Biological Barriers, Engineering Strategies, and Clinical Challenges",
+      "summary": "Review of capsid-engineering strategies (rational design, directed evolution, computational) to improve AAV tropism and lower vector dose in hard-to-transduce tissues.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41933930/",
+      "score": 3,
+      "notes": "[TRACK:A] \u2014 Maps the vector-engineering route (capsid redesign) that Nautilus's particle-agnostic, works-on-unmodified-vectors engager is positioned to avoid; competitive framing, not a method to adopt. VERIFY exact journal/issue date."
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "Competitive & adjacent landscape",
+      "source": "PMC",
+      "title": "Genetically Encoded SpyTag Enables Modular AAV Retargeting via SpyCatcher-Fused Ligands for Targeted Gene Delivery",
+      "summary": "A SpyTag inserted into the rAAV2 capsid lets SpyCatcher-DARPin ligands be covalently attached post-assembly, redirecting transduction to EGFR/EpCAM/HER2 cell lines.",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12814547/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:c] \u2014 Covalent, genetically-encoded particle-protein coupling (CHARIOT-type category): a direct contrast to the non-covalent, no-vector-engineering engager claim, and it DOES require capsid engineering. ACS Synth Biol, listed as published 2025-12-22 (not new) \u2014 logged for the competitive map."
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "Competitive & adjacent landscape",
+      "source": "Univ. of Pittsburgh (tech transfer)",
+      "title": "AAV Potentiator Polypeptides: Unlocking Deeper Tissue Penetration for Next-Generation Gene Therapy",
+      "summary": "Preclinical (TRL4, patent pending) AAV potentiator polypeptides claimed to help AAV reach deeper tissue targets more efficiently.",
+      "url": "https://inventions.pitt.edu/technologies/aav-potentiator-polypeptides--07037",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:a; IP] \u2014 Transduction-/delivery-enhancer reagent category (status-quo competitor to the engager). Patent-pending, available for licensing; relevant to FTO scan. Undated tech-transfer listing \u2014 VERIFY filing status."
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "Critical reagents & analytical methods",
+      "source": "JoVE",
+      "title": "Standardisation of Analytical Characterization of Adeno-Associated Virus",
+      "summary": "Review of reference-standard materials and methods for characterizing AAV critical quality attributes including empty/full capsid ratio.",
+      "url": "https://www.jove.com/v/71152/standardisation-analytical-characterization-adeno-associated-virus",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Background for the pan-serotype capsid-titer and full-vs-empty capsid candidate themes; confirms persistent lack of standardized reference materials/methods (the gap Track B targets). VERIFY publication date (listed ~2026)."
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "Critical reagents & analytical methods",
+      "source": "WuXi AppTec DMPK (CRO write-up of Bioanalysis paper)",
+      "title": "An ultra-sensitive UPLC-MS method for ADC payload analysis developed by WuXi AppTec DMPK",
+      "summary": "UPLC-MS/MS method for free MMAE in cynomolgus plasma reported at an LLOQ of 5 pg/mL versus the 25-50 pg/mL typical of conventional methods.",
+      "url": "https://dmpkservice.wuxiapptec.com/articles/537-bioanalysis-publication-an-ultra-sensitive-uplc-ms-method-for-adc-payload-analysis-developed-by-wuxi-apptec-dmpk/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;VERIFY] \u2014 Bears on the ADC payload-class binder theme: free-payload bioanalysis still leans on MS, not a defined anti-payload binder. VERIFY LLOQ (5 pg/mL) and run-time claims against the primary Bioanalysis paper; source is a CRO marketing write-up."
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "Critical reagents & analytical methods",
+      "source": "Patent (EP, Google Patents)",
+      "title": "EP4658809A1 - Capping assay (isotope-labelled reagents with capping enzymes for Cap0/Cap1 mRNA quantification by MS)",
+      "summary": "Patent application describing isotope-labelled reagents plus capping enzymes followed by digestion and MS to quantify mRNA cap species including Cap0 and Cap1.",
+      "url": "https://patents.google.com/patent/EP4658809A1/en",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;IP;VERIFY] \u2014 Directly on the Cap0/Cap1 mRNA-capping discrimination theme; also surfaced a parallel family using an anti-m7G cap-specific binding substance in ELISA (a protein-shaped reagent the thesis could target). IP posture in this space is active \u2014 VERIFY claims/assignee before any strategy use."
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "Critical reagents & analytical methods",
+      "source": "Int. J. Mol. Sci. (MDPI)",
+      "title": "Tritosome-digestion LC-MS/MS platform for conjugated-payload quantification in dual-payload ADCs (Int. J. Mol. Sci. 2026, 27, 5874)",
+      "summary": "A tritosome-digestion LC-MS/MS workflow reported as a unified platform for quantifying conjugated payloads in dual-payload ADCs, validated in an hFcRn transgenic mouse PK study.",
+      "url": "https://mdpi-res.com/d_attachment/ijms/ijms-27-05874/article_deploy/ijms-27-05874.pdf",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;VERIFY] \u2014 ADC payload-class binder theme: shows multi-payload bioanalysis still depends on digestion+MS rather than defined payload-class binders. VERIFY exact title/authors (derived from abstract snippet) and the PK-validation claim."
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "AAV / LNP delivery",
+      "source": "Nat Biomed Eng (PubMed)",
+      "title": "Protein nanocages enable programmable and targeted mRNA delivery",
+      "summary": "A genetically encoded, self-assembling protein-cage platform (PCT-RD) co-packages mRNA and uses surface-displayed single-domain antibodies for cell-specific delivery, presented as a scalable alternative to lipid nanoparticles.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155166/",
+      "score": 4,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:e] \u2014 Non-LNP, genetically encoded delivery vehicle whose cell targeting requires engineering the carrier (surface sdAb display); the \"engineer the particle\" approach the Particle Engager positions against with its drop-in, unmodified-particle claim. Distinct delivery-platform competitor to track. DOI 10.1038/s41551-026-01849-7."
     }
   ]
 }
