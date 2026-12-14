@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12",
-  "total": 1001,
+  "generated": "2026-12-14",
+  "total": 1007,
   "articles": [
     {
       "date": "2024-07-01",
@@ -10011,6 +10011,66 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43155166/",
       "score": 4,
       "notes": "[TRACK:A] [FLAG:COMPETITOR:e] \u2014 Non-LNP, genetically encoded delivery vehicle whose cell targeting requires engineering the carrier (surface sdAb display); the \"engineer the particle\" approach the Particle Engager positions against with its drop-in, unmodified-particle claim. Distinct delivery-platform competitor to track. DOI 10.1038/s41551-026-01849-7."
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Competitive & adjacent landscape",
+      "source": "AllSci (industry news)",
+      "title": "Source Bio exits stealth with $38M to develop fat-cell AAV gene therapy for MASH and chronic disease",
+      "summary": "Source Bio launched on 2026-12-09 with a $38M Series A (Playground Global) to build adipose-tropic AAV vectors given by local subcutaneous injection, lead FGF21 candidate SB-FGF21 targeting a 2027 Phase 1.",
+      "url": "https://allsci.com/news/biotech/mash-gene-therapy-source-bio-raises-38m-series-to/",
+      "score": 4,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:b;VERIFY] \u2014 New AAV delivery entrant pursuing tissue-tropic capsids via vector engineering (the vector-engineering route, distinct from Nautilus Logic's vector-agnostic/no-reengineering engager thesis); $38M raise, SB-FGF21 and 2027 Phase 1 plan are claims unverified vs a primary source."
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Competitive & adjacent landscape",
+      "source": "ValueAdd VC (industry news)",
+      "title": "WhiteLab Genomics Raises $26M Series B to Design Gene Therapies With AI",
+      "summary": "WhiteLab Genomics raised a $26M Series B (led by AVP) for an AI platform that designs gene-therapy delivery systems, with AAV delivery designs reported to cross the blood-brain barrier in animal studies.",
+      "url": "https://valueaddvc.com/pulse/whitelab-genomics-26m-series-b-2026",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:b;VERIFY] \u2014 AI-driven capsid/delivery-design competitor (category b, vector engineering); reported Oct 2026 (>14 days); $26M figure and BBB-crossing claim unverified vs a primary source."
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Bispecific Nanobody Broadly Neutralizes and Cross-Protects against Three Highly Pathogenic Human Coronaviruses",
+      "summary": "Generated a bispecific VHH-Fc from phage-display-derived single-domain antibodies with cryo-EM-mapped epitopes that broadly neutralizes and cross-protects against SARS-CoV, SARS-CoV-2 and MERS-CoV.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117259/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:STRUCTURE;VERIFY] \u2014 Bispecific-nanobody engineering + cryo-EM structural epitope mapping, a template for the engager's two-arm (particle + cell) VHH architecture; affinity/neutralization figures to verify. DOI 10.1021/acsnano.6c10948. Pub 2026-12-01."
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "Competitive & adjacent landscape",
+      "source": "GlobeNewswire (industry news)",
+      "title": "Umoja Biopharma reports initial clinical data for UB-VV400, an in vivo CD22-directed CAR-T candidate, at ASH 2026",
+      "summary": "Reported initial clinical data for UB-VV400, an in vivo CD22-directed CAR-T generated with the VivoVec lentiviral delivery platform (no leukapheresis or lymphodepletion), showing 83% overall and 67% complete response at the highest dose with rapamycin.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/13/3420386/0/en/umoja-biopharma-reports-initial-clinical-data-for-ub-vv400-an-in-vivo-cd22-directed-car-t-cell-therapy-candidate-in-oral-presentation-at-the-68th-ash-annual-meeting.html",
+      "score": 5,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:e;VERIFY] \u2014 Receptor-targeted in vivo delivery (engineered lentiviral VivoVec) reaching clinical proof-of-concept strengthens the pre-targeting / engineered-vector delivery competitor category; distinct from the vector-agnostic engager but validates in-vivo targeted delivery demand; ORR 83% / CR 67% (n=6) figures to verify. Pub 2026-12-13."
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "Critical reagents & analytical methods",
+      "source": "PubMed",
+      "title": "Dual-Handle Purification for Structurally Defined Cap2 mRNA Using Cap Chromatography and Oligo(dT) Affinity Chromatography",
+      "summary": "Established a dual-handle (hydrophobic-tag cap chromatography plus oligo-dT affinity) purification workflow producing structurally defined Cap2 mRNA with dsRNA below the dot-blot assay detection limit.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43070101/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE] \u2014 Reports dsRNA \"below the detection limit of the dot-blot assay\"; the dot-blot/J2 antibody is the incumbent dsRNA readout, reinforcing the case for a defined anti-dsRNA binder with a declared detection floor (J2-replacement register theme). DOI 10.1002/bit.70442. Pub 2026-11-23."
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "Critical-reagent deficiency signals",
+      "source": "PubMed",
+      "title": "Nanobodies to GPVI as alternative reagents for platelet spreading",
+      "summary": "Showed that trivalent GPVI-targeting nanobody Nb2-3 reproduces CRP-XL-level platelet spreading as a defined, recombinant, standardizable alternative to the batch-variable incumbent ligand.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41992916/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:DEFICIENCY;CANDIDATE] \u2014 States incumbent GPVI ligand CRP-XL has \"non-defined structure, batch variability, and high cost\"; a defined recombinant nanobody is offered as a standardizable replacement \u2014 a clean template for the defined-recombinant-replacement-for-an-ill-defined-reagent thesis (pattern-matches the anti-HCP polyclonal-replacement theme). DOI 10.1080/09537104.2026.2653068. Note e-pub 2026-04-17 (print Dec 2026 issue), not newly published; included as a strong conceptual exemplar."
     }
   ]
 }
