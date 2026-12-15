@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14",
-  "total": 1007,
+  "generated": "2026-12-15",
+  "total": 1011,
   "articles": [
     {
       "date": "2024-07-01",
@@ -10071,6 +10071,46 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/41992916/",
       "score": 3,
       "notes": "[TRACK:B] [FLAG:DEFICIENCY;CANDIDATE] \u2014 States incumbent GPVI ligand CRP-XL has \"non-defined structure, batch variability, and high cost\"; a defined recombinant nanobody is offered as a standardizable replacement \u2014 a clean template for the defined-recombinant-replacement-for-an-ill-defined-reagent thesis (pattern-matches the anti-HCP polyclonal-replacement theme). DOI 10.1080/09537104.2026.2653068. Note e-pub 2026-04-17 (print Dec 2026 issue), not newly published; included as a strong conceptual exemplar."
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "Structure-guided optimization of ionizable lipids for highly efficient liver- and spleen-biased mRNA delivery",
+      "summary": "A modular ~7,800-lipid virtual library with ML-assisted screening yields organ-biased ionizable lipids whose liver- vs spleen-tropism tracks distinct ApoE- vs ApoH-dominated serum protein-corona signatures.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171704/",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:CANDIDATE;VERIFY;COMPETITOR:a] \u2014 Lipid-engineering/reformulation route (77 of ~7,800 lipids synthesized) to tune tropism is the laborious particle-engineering the Particle Engager positions against; distinct ApoE- vs ApoH-corona signatures driving organ bias bear on the Track B 'defined serum/ApoE replacement for LNP potency assays' theme. VERIFY numeric claims (2.3x/1.8x vs ALC-0315, 85.5% spleen specificity). Biomaterials, e-pub 2026-12-04, DOI 10.1016/j.biomaterials.2026.124814."
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "Critical reagents & analytical methods across modalities",
+      "source": "PubMed (Front Immunol)",
+      "title": "Development and validation of the IFN-\u03b3 FlowCytoScreen for cytokine-based potency assessment of advanced therapy medicinal products",
+      "summary": "A flow-cytometry IFN-\u03b3 secretion assay was developed and validated as a standardizable, multiparametric alternative to ELISpot for potency testing of cell and gene therapy products.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42978955/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:DEFICIENCY;VERIFY] \u2014 names a specific deficiency of the ELISpot reference potency method (lack of standardization, limited multiparametric capacity); the validated flow alternative depends on the Miltenyi IFN-\u03b3 Secretion Assay Detection Kit (single-source commercial reagent). VERIFY: validation performance claims. DOI 10.3389/fimmu.2026.1959178."
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed (Bio-protocol)",
+      "title": "Cost-Effective Transient Expression of Viral Glycoproteins Using Mammalian Expi293F Cells",
+      "summary": "A transient Expi293F protocol produces difficult multi-subunit viral glycoproteins at under 10% of conventional transfection cost using commercially available components.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43169574/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] \u2014 low-cost recombinant-expression protocol relevant to in-house production of antigen targets and binder/engager constructs; builds on antibody-production workflows. VERIFY: the <10%-of-conventional-cost claim. DOI 10.21769/BioProtoc.5899."
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "Competitive & adjacent landscape",
+      "source": "Human Gene Therapy",
+      "title": "A Modular Polymer Enhancer Promotes AAV Transduction and Circumvents Preexisting Immunity in Nonhuman Primates",
+      "summary": "A cargo-less PLGA enhancer polymer primes a macrophage secretome that boosts AAV uptake and reduces anti-AAV8 neutralizing-antibody activity, restoring transduction in vitro and in a mouse model.",
+      "url": "https://doi.org/10.1177/10430342261471124",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:a;VERIFY] \u2014 status-quo competitor class (transduction-enhancer / delivery-boosting reagent) that also tackles the pre-existing-immunity barrier, but via a separate macrophage-secretome mechanism rather than bridging unmodified particles to receptors as the engager does. Online 2026-07-29 (older). VERIFY: transduction-boost and nAb-circumvention efficacy claims. DOI 10.1177/10430342261471124."
     }
   ]
 }
