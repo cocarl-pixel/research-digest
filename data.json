@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15",
-  "total": 1011,
+  "generated": "2026-12-16",
+  "total": 1017,
   "articles": [
     {
       "date": "2024-07-01",
@@ -10111,6 +10111,66 @@
       "url": "https://doi.org/10.1177/10430342261471124",
       "score": 3,
       "notes": "[TRACK:A] [FLAG:COMPETITOR:a;VERIFY] \u2014 status-quo competitor class (transduction-enhancer / delivery-boosting reagent) that also tackles the pre-existing-immunity barrier, but via a separate macrophage-secretome mechanism rather than bridging unmodified particles to receptors as the engager does. Online 2026-07-29 (older). VERIFY: transduction-boost and nAb-circumvention efficacy claims. DOI 10.1177/10430342261471124."
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "Analyzing the impact of ionizable lipid identity, purity, and stability on lipid nanoparticle performance",
+      "summary": "Synthesis- or degradation-derived impurities in ionizable lipids and batch-to-batch variability sharply reduced mRNA-LNP potency despite unchanged particle size and encapsulation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42385332/",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:DEFICIENCY;VERIFY] \u2014 Named failure mode: ionizable-lipid lot/impurity variability silently destroys LNP transfection potency with no change in conventional physicochemical CQAs; supports a lot-controllable LNP-potency reagent/assay thesis. HPLC-CAD/LC-HRMS figures [UNRETRIEVED]."
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "Lipid nanoparticles with aptamers enable targeted mRNA delivery to CD4+ T cells",
+      "summary": "Aptamer-decorated LNPs bound CD4 at nanomolar affinity and enriched mRNA delivery to CD4+ T cells in vivo, a ligand-bridges-particle-to-receptor approach adjacent to the engager concept.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41761629/",
+      "score": 4,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:e;VERIFY] \u2014 Receptor-targeted particle delivery via a conjugated ligand (covalent, not an unmodified-vector drop-in); closest literature analog to the Particle-Engager targeting story. 70-fold spleen-enhancement claim [UNRETRIEVED]."
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "Structure-function relationships of ionisable lipids: headgroup-driven changes in lipid nanoparticle architecture and mRNA delivery outcomes",
+      "summary": "Systematic headgroup and linker variation of ALC-0315- and SM-102-type ionizable lipids mapped how apparent pKa and lipid organisation drive mRNA-LNP delivery.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192674/",
+      "score": 3,
+      "notes": "[TRACK:A] \u2014 Background on the ionizable-lipid design space relevant to the LNP arm of the engager platform."
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Construction and Characterization of Rabbit scFv Antibodies Targeting Fibronectin by Phage Display Technology",
+      "summary": "Phage display yielded monomeric rabbit scFvs against fibronectin with apparent KD 11-432 nM, positioned as defined research reagents for assay development.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42941847/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;VERIFY] \u2014 Example of a defined, sequence-controlled recombinant binder made as an assay reagent (bears on defined-recombinant-replacement theme). KD 11.21-432.06 nM [UNRETRIEVED-independently]."
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Biocompatible Cyclization Strategies for Programming Phage-Displayed Peptide Libraries",
+      "summary": "Reviews five on-phage cyclization chemistries (chemical, enzymatic, genetic-code-expansion) that select cyclic and bicyclic macrocyclic peptide binders reaching nanomolar-to-micromolar affinity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183394/",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE] \u2014 Route-M toolkit for building sequence-defined cyclic/bicyclic peptide binders; directly on the macrocycle gate admitted 2026-09-16."
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Critical reagents & analytical methods across modalities",
+      "source": "PubMed",
+      "title": "A DNA-guided prokaryotic argonaute enables programmable RNA cleavage for sequencing and quality control of in vitro-transcribed RNAs",
+      "summary": "A DNA-guided Argonaute endonuclease enables programmable mRNA cleavage for LC-MS/MS-based capping, poly(A) and modification QC without PAM constraints.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42405280/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Reagent-enabled IVT-mRNA QC method (capping/poly(A)); analytical background for Track B modality coverage."
     }
   ]
 }
