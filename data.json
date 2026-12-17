@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16",
-  "total": 1017,
+  "generated": "2026-12-17",
+  "total": 1023,
   "articles": [
     {
       "date": "2024-07-01",
@@ -10171,6 +10171,66 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42405280/",
       "score": 3,
       "notes": "[TRACK:B] \u2014 Reagent-enabled IVT-mRNA QC method (capping/poly(A)); analytical background for Track B modality coverage."
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "Autonomous de novo protein binder design with Claude",
+      "summary": "An LLM agent (Claude Opus 4.8) autonomously ran 16 de novo binder design campaigns and released experimental binding data for 1,320 designs, reporting multiple confirmed binders including 28 of 90 designs against the E3 ligase subunit RBX1.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770055v1",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] \u2014 Autonomous agent-driven de novo binder pipeline with released experimental binding data is directly the Phase-2 de-novo-binder capability needed to replace the borrowed literature tool sequences (AAVX VHH, anti-PEG 3.3); VERIFY the 28/90 RBX1 hit rate and 1,320-design count against the preprint."
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Binder engineering & structural characterization",
+      "source": "bioRxiv",
+      "title": "Zero-shot de novo design of covalent protein binders",
+      "summary": "A zero-shot computational workflow designed de novo proteins binding HER2 with sub-micromolar affinity, with a fluorosulfate-bearing variant selectively and covalently labeling HER2-overexpressing cancer cells.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771211v1",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:VERIFY] \u2014 Zero-shot de novo binder design extends designed-binder capability; covalent modality is adjacent to (not the same as) the non-covalent Particle Engager, so relevant as a capability signal rather than a drop-in reagent; VERIFY the sub-uM HER2 affinity claim."
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "De novo design of high-affinity miniproteins that inhibit \u03b1-synuclein fibril formation",
+      "summary": "De novo-designed miniprotein binders are reported to bind \u03b1-synuclein and inhibit its fibril formation.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773951v1",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:VERIFY] \u2014 Fresh de novo miniprotein binder campaign against a defined target; direct Phase-2 de-novo-binder capability signal toward replacing borrowed tool sequences (AAVX VHH, anti-PEG 3.3). VERIFY the 'high-affinity'/Kd claims against the preprint."
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "Critical reagents & analytical methods",
+      "source": "PubMed",
+      "title": "Full-Length Staphylococcal Protein A Thermodynamically Favors a Compact Unfolded Ensemble in Atomistic Simulations",
+      "summary": "Atomistic simulations suggest full-length Protein A populates a compact, largely unfolded ensemble while its isolated IgG-binding domains retain stable three-helix bundles.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164495/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;VERIFY] \u2014 Bears on the residual-Protein-A detection reagent theme: if leached full-length SpA is conformationally unlike isolated domains, an anti-Protein-A detection binder's epitope availability may differ; computational only. VERIFY simulation-derived stability/Tm values. DOI 10.1021/acs.jpcb.6c06274"
+    },
+    {
+      "date": "2026-11-21",
+      "topic": "Critical reagents & analytical methods",
+      "source": "PubMed",
+      "title": "Quantification of Poloxamer 188 in tangential flow filtration retentate streams using reversed-phase HPLC with charged aerosol detection",
+      "summary": "A reversed-phase HPLC with charged-aerosol-detection method, validated to ICH Q2(R2), quantifies the AAV/biologic stabilizing excipient poloxamer 188 in formulation buffers including AAV-containing samples.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103151/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:VERIFY] \u2014 Validated analytical method for a critical AAV formulation excipient (P188); relevant to cross-modality analytical/CMC method coverage, but P188 is a small-molecule excipient, not a buildable binder target. VERIFY validation ranges/accuracy. DOI 10.1016/j.jpba.2026.117808"
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "Regulatory / FDA",
+      "source": "FDA",
+      "title": "OTP Guidance Webinar: Potency Assurance for Cellular and Gene Therapy Products (Dec 10, 2026)",
+      "summary": "FDA's Office of Therapeutic Products held a webinar on its finalized Potency Assurance for Cellular and Gene Therapy Products guidance (finalized Nov 3, 2026).",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/otp-guidance-webinar-potency-assurance-cellular-and-gene-therapy-products-12102026",
+      "score": 3,
+      "notes": "[TRACK:AB] \u2014 Webinar on the finalized potency-assurance guidance (supersedes 2023 draft): expects >=1 qualified quantitative potency release assay before pivotal trials and qualified reference/control materials with defined ownership/transfer; shapes Track A go/no-go assay strategy and the Track B critical-reagent thesis. Substance already tracked from the Nov 3 finalization; this is the elaboration webinar."
     }
   ]
 }
