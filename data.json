@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17",
-  "total": 1023,
+  "generated": "2026-12-18",
+  "total": 1041,
   "articles": [
     {
       "date": "2024-07-01",
@@ -10231,6 +10231,186 @@
       "url": "https://www.fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/otp-guidance-webinar-potency-assurance-cellular-and-gene-therapy-products-12102026",
       "score": 3,
       "notes": "[TRACK:AB] \u2014 Webinar on the finalized potency-assurance guidance (supersedes 2023 draft): expects >=1 qualified quantitative potency release assay before pivotal trials and qualified reference/control materials with defined ownership/transfer; shapes Track A go/no-go assay strategy and the Track B critical-reagent thesis. Substance already tracked from the Nov 3 finalization; this is the elaboration webinar."
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "AAV capsid sites breakdown: large protein insertions impact on vector dynamics",
+      "summary": "Study maps how large protein insertions at AAV capsid sites affect vector structural dynamics and fitness, informing where bulky domains can be tolerated.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42490955/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:STRUCTURE] \u2014 Insertion-tolerance / mosaic-vector structural data (topic-1 expanded terms); bears on whether capsid engineering can host binder-sized domains, context for the non-engineering engager positioning."
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "An Expanded Toolbox for Versatile Chemical Editing of Adeno-Associated Virus",
+      "summary": "Describes expanded chemical-editing chemistries to covalently modify AAV capsids for conjugation of functional moieties.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41479173/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:c] \u2014 Covalent conjugation / chemical-editing route to particle-protein coupling = competitor category c; direct contrast with Nautilus's non-covalent, no-vector-modification engager claim."
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "A facile chemical strategy to synthesize precise AAV-protein conjugates for targeted gene delivery",
+      "summary": "A chemical strategy produces defined AAV-protein conjugates to redirect vector tropism for targeted delivery.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41625253/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:c;IP] \u2014 Second concrete 2026 covalent-conjugation competitor (category c); the 'precise conjugate' chemistry is a potential FTO/competitive-posture signal vs the non-covalent engager."
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "Binder engineering & structural characterization",
+      "source": "bioRxiv",
+      "title": "State-selective nanobodies to probe Guanylate-binding protein coat assembly and function",
+      "summary": "Eight nanobodies with paralog- and conformation-selectivity were raised against GBP1; cryo-EM of four placed epitopes near the LG-domain dimer interface (Nb202 at 4.1 A).",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.09.30.755308v2.full",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:STRUCTURE;CANDIDATE] \u2014 Conformation-selective nanobody engineering + cryo-EM epitope mapping is the exact capability needed for a conformation-selective full-vs-empty AAV capsid binder (register theme). Preprint, not peer-reviewed."
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Engineering a beta-Sheet Enables Bispecific Binding in Single VHH Domains",
+      "summary": "Engineering the VHH framework beta-sheet created a second paratope, enabling bispecific binding within a single VHH domain.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42152502/",
+      "score": 3,
+      "notes": "[TRACK:AB] \u2014 Single-domain bispecific VHH is directly relevant to the bispecific engager architecture (two arms in one small scaffold) and to designed-binder capability."
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Controlling Tricyclic Peptide Architecture in mRNA Display through Orthogonal Reactivity",
+      "summary": "Tetrafunctional scaffolds encoded into mRNA display yielded tricyclic peptides, with best hits reported at low-nanomolar affinity against an antibody and the Fzd5 receptor.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42205060/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE;VERIFY] \u2014 Route-M (constrained macrocycle) capability now in scope; demonstrates sequence/architecture-defined cyclic binders to protein targets. VERIFY the low-nM affinity claim."
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed",
+      "title": "An iterative strategy to design 4-1BB agonist nanobodies de novo with generative AI models",
+      "summary": "An iterative generative-AI pipeline produced de novo 4-1BB nanobody designs with in silico binding scores comparable to a reference, but this screening round did not yield a high-affinity in vitro binder.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40659740/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Honest negative/limitation on current de novo nanobody generative design success rates; calibrates expectations for the Phase 2 binder campaign."
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "Competitive & adjacent landscape",
+      "source": "Business Wire",
+      "title": "Vyriad launches G-Link modular retargeting platform for lentiviral vector delivery (ASGCT 2026)",
+      "summary": "Vyriad presented G-Link, a modular protein that non-genetically retargets lentiviral vectors to T cells and boosts ex vivo T-cell transduction, launched as a commercial platform.",
+      "url": "https://www.businesswire.com/news/home/20260520542438/en/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:e;VERIFY] \u2014 Closest public analog to the Particle Engager concept: a modular bridging protein for receptor-targeted vector delivery (category e). NOTE this is ASGCT May-2026, not new this week; surfaced for the competitive register. VERIFY the transduction-boost specifics against the release."
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "Critical reagents & analytical methods across modalities",
+      "source": "PubMed",
+      "title": "It's what's on the inside that counts: Capsid content as a critical quality attribute for AAV characterization",
+      "summary": "Review of full/empty/partial capsid content as an AAV CQA; concludes no single current method gives a comprehensive, unequivocal assessment and many miss genome integrity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42375475/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;DEFICIENCY] \u2014 CANDIDATE: conformation-selective full-vs-empty AAV capsid binder. DEFICIENCY (named): existing full/empty methods are individually non-comprehensive and under-assess genome integrity, the gap a defined conformational binder could address."
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "Critical reagents & analytical methods across modalities",
+      "source": "PubMed",
+      "title": "Expanding Biolayer Interferometry Applications for Residual Biomolecule Detection and Quantitation of Bispecifics and AAV Viral Particles",
+      "summary": "Reports enhanced BLI accuracy/precision/sensitivity, including distinguishing empty vs full AAV populations by differential saturation on Octet AAVX biosensors at matched capsid titer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42505466/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:CANDIDATE] \u2014 Directly relevant to Track A's primary go/no-go readout (BLI particle-arm binding) and to Track B full/empty and ligand-count candidate themes; AAVX biosensor is the same anti-AAV-capsid reagent class the engager POC uses."
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "Development of a replication-competent adeno-associated virus type 2 with HiBiT-tagged VP proteins for monitoring infectious virus dynamics and capsid conformational states",
+      "summary": "A HiBiT tag in the AAV2 VP1/VP2 N-terminus gives a conformationally sensitive luminescent readout whose heat-dependent accessibility distinguishes unassembled VP, assembled empty capsids, and genome-containing particles.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191009/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;VERIFY] - J Virol, DOI 10.1128/jvi.01791-26, epub 12-15. Bears on the conformation-selective full-vs-empty / capsid-content characterization theme: VP1/VP2 N-terminal externalization state is measurable and discriminates capsid populations. This is a tag-based reporter method, NOT a binder, so it is adjacent evidence for a designed conformation-selective capsid binder rather than one itself. VERIFY: insertion cut specific infectivity ~5-fold; 65C heating raised HiBiT signal up to 10-fold."
+    },
+    {
+      "date": "2026-12-08",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "A site-precluded antibody discovery platform enables de novo isolation of epitope-distinct antibodies",
+      "summary": "SPACE, a reference-antibody-capture phage-display workflow, steers selection toward epitope-distinct binders against unmodified antigen and was validated on CD38/CD33 using biolayer interferometry and AlphaFold 3 epitope modeling.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202098/",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:CANDIDATE] - iScience, DOI 10.1016/j.isci.2026.118439, epub 12-08. Epitope-steered de-novo binder discovery directly relevant to Phase-2 de-novo-binder capability and to Track-B designed epitope-defined reagents; uses BLI (NL's primary particle-arm go/no-go method) and AF3. Authors' caveat: epitope-distinct binders were NOT necessarily more potent in BiTE/CAR-T formats."
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed",
+      "title": "Leakage-Free Evaluation of Layer Choice in Protein Language Models for Mutation Effect Prediction",
+      "summary": "Benchmarking ESM-2 and SaProt on 63 ProteinGym assays shows the widely used multi-layer embedding-fusion gains are an artifact of random train-test splits and vanish under leakage-free splits, where the final layer alone suffices.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203142/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:DEFICIENCY;VERIFY] - Bioinformatics, DOI 10.1093/bioinformatics/btag943, epub 12-16. Named failure mode: random-split evaluation leakage inflates pLM layer-fusion benchmarks (random position vectors reproduced rho~0.60, collapsing to 0.10-0.14 under leakage-free splits). Tooling-reliability caution for Phase-2 de-novo-binder ML; pairs with the 12-11 homology-leakage paper. VERIFY all rho figures vs source."
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed",
+      "title": "Mixture of experts enables efficient, effective and interpretable protein representation",
+      "summary": "ProteinMoE, a 16-billion-parameter sparse mixture-of-experts protein language model, reports state-of-the-art results across 2,800+ tasks including mutation-effect prediction and de novo sequence design while activating only a fraction of parameters per residue.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193632/",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] - Nat Methods, DOI 10.1038/s41592-026-03410-5, epub 12-15. New foundation-model tooling for the Phase-2 de-novo-design / affinity-prediction stack; expert-level activations claim intrinsic interpretability that may aid developability triage. VERIFY: 16B params, ~28% params/residue, 67.7% compute reduction, 2,800+ tasks, 1.2T-AA pretraining."
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed",
+      "title": "UniBA: Adaptive Integration of Sequence and Multi-Scale Structural Modeling for Improved Protein-Protein Binding Affinity Prediction",
+      "summary": "UniBA fuses a protein-pair language model with multiscale interface and coarse-grained structure graphs to predict protein-protein binding affinity, reporting gains especially for antibody-antigen and TCR-pMHC complexes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190585/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:VERIFY] - J Chem Theory Comput, DOI 10.1021/acs.jctc.6c01640, epub 12-15. Affinity-prediction tooling relevant to Phase-2 binder developability ranking; authors report structure info dominates canonical PPIs while sequence info helps immune complexes. VERIFY benchmark deltas vs source."
+    },
+    {
+      "date": "2026-09-28",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed",
+      "title": "A low-complexity, tissue-function-guided engineering workflow for AlphaFold 3-assisted affinity maturation of a CD21 diagnostic nanobody",
+      "summary": "An AlphaFold 3-guided, low-complexity mutagenesis workflow (64 single mutants) matured an anti-CD21 diagnostic nanobody to a dual mutant with improved affinity and IHC staining, and found recombinant-antigen affinity correlated only incompletely with tissue-staining performance.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200063/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:CANDIDATE;DEFICIENCY;VERIFY] - J Biol Eng, DOI 10.1186/s13036-026-00772-4, epub 09-28 (newly PubMed-indexed this window). Compact AF3-assisted affinity-maturation workflow is a Phase-2-relevant alternative to large display libraries for a designed diagnostic binder (Track-B). DEFICIENCY: optimizing binders on recombinant-antigen affinity alone can misrank real-use performance. VERIFY: 10.72-fold affinity gain, 2.45-fold staining gain, Pearson r=0.49."
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Discovery of a Fluoroacetamide Amino Acid Side Chain That Optimally Staples Peptides via Fluorine-Thiol Displacement Reaction",
+      "summary": "A catalyst-free fluorine-thiol stapling chemistry is optimized by side-chain length, with a 2,4-diaminobutyric-acid-based fluoroacetamide (n=2) giving the best macrocyclization and alpha-helicity among the variants tested.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191871/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE] - Biochemistry, DOI 10.1021/acs.biochem.6c00506, epub 12-15. Route-M enabling chemistry: a metal-free stapling method broadening the constrained/stapled-peptide toolkit for designed macrocyclic binders (buildable gate widened 2026-09-16). Model targets were beta-catenin and Notch, not NL reagents."
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Engineering Reversible Covalent Protein-Protein Interactions with a Genetically Encoded Salicylaldehyde Warhead",
+      "summary": "A genetically encoded salicylaldehyde noncanonical amino acid forms a reversible Schiff base with a target lysine, giving GFP- and EGFR-binding nanobodies roughly 100-fold affinity enhancement by prolonging complex lifetime without loss of specificity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183035/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:COMPETITOR:c;VERIFY] - J Am Chem Soc, DOI 10.1021/jacs.6c23464, epub 12-14. Reversible-covalent binder-stabilization chemistry sits in the covalent-conjugation adjacent space (competitor category c); relevant as a binder-engineering technique and as a contrast to NL's strictly non-covalent engager claim. VERIFY: ~100-fold affinity enhancement; salicylaldehyde/Lys Kd ~1.42e-2 M."
     }
   ]
 }
