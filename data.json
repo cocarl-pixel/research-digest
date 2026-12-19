@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18",
-  "total": 1041,
+  "generated": "2026-12-19",
+  "total": 1056,
   "articles": [
     {
       "date": "2024-07-01",
@@ -10411,6 +10411,156 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43183035/",
       "score": 3,
       "notes": "[TRACK:AB] [FLAG:COMPETITOR:c;VERIFY] - J Am Chem Soc, DOI 10.1021/jacs.6c23464, epub 12-14. Reversible-covalent binder-stabilization chemistry sits in the covalent-conjugation adjacent space (competitor category c); relevant as a binder-engineering technique and as a contrast to NL's strictly non-covalent engager claim. VERIFY: ~100-fold affinity enhancement; salicylaldehyde/Lys Kd ~1.42e-2 M."
+    },
+    {
+      "date": "2026-06-01",
+      "topic": "Competitive & adjacent landscape",
+      "source": "PubMed",
+      "title": "Receptor-Guided AAV Tropism Engineering via MATCH",
+      "summary": "SpyTag inserted into capsid loops lets targeting proteins covalently attach to mosaic AAV-DJ/AAV9, retargeting TfR1 and crossing into brain parenchyma in humanized mice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42176353/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:c;IP] \u2014 Direct comparator to the non-covalent engager: a covalent SpyTag/SpyCatcher conjugation route that still requires capsid engineering, sharpening the unmodified-vector FTO/positioning story."
+    },
+    {
+      "date": "2026-01-19",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "High-Affinity Protein Binder Design via Flow Matching and In Silico Maturation (PPIFlow)",
+      "summary": "Flow-matching binder design with in silico maturation reports picomolar-to-nanomolar VHH binders across most of a therapeutic target panel.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.01.19.700484v2",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] \u2014 Candidate method for the de novo particle-arm/cell-arm binder work; self-reported pM VHH affinities require experimental confirmation before use in any construct decision."
+    },
+    {
+      "date": "2026-11-01",
+      "topic": "Critical reagents & analytical methods across modalities",
+      "source": "PubMed",
+      "title": "Standardizing pre-existing anti-PEG antibody detection: binding features and clinical relevance",
+      "summary": "Builds a standardized anti-PEG ELISA and reports IgG mainly recognizes the PEG backbone while IgM targets the methoxy end group, with different complement-activating behavior.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42699609/",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:CANDIDATE;VERIFY] \u2014 Backbone-vs-end-group distinction is exactly the declared-specificity axis in the anti-PEG binder register theme and bears on the LNP arm's anti-PEG clone 3.3 tool sequence (binding-feature claims need source check)."
+    },
+    {
+      "date": "2026-07-01",
+      "topic": "Critical reagents & analytical methods across modalities",
+      "source": "PubMed",
+      "title": "SPR-based binding characterization for screening RNA-loaded LNPs: species cross-reactivity in LNP-ApoE interactions",
+      "summary": "Uses SPR with ApoE as a model protein to characterize LNP-protein binding and map species cross-reactivity for RNA-loaded lipid nanoparticles.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40623695/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE] \u2014 Directly on the 'ApoE variants with defined stable activity' register theme; a sequence-defined ApoE surrogate would remove a serum-derived, variable reagent from LNP potency/uptake assays."
+    },
+    {
+      "date": "2026-11-01",
+      "topic": "Critical-reagent deficiency signals",
+      "source": "PubMed",
+      "title": "dsRADAR: Imaging and Detecting Cellular dsRNA by Repurposing RNA-Binding Proteins",
+      "summary": "Proposes dsRNA-binding-domain reagents as alternatives to J2/K1 antibodies, stating that J2 and K1 suffer from sequence bias and low sensitivity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42839735/",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:DEFICIENCY;CANDIDATE] \u2014 Named failure mode: J2/K1 sequence bias and low sensitivity for dsRNA detection; directly supports the anti-dsRNA/J2-replacement candidate theme and favors a defined dsRBD or engineered binder."
+    },
+    {
+      "date": "2026-11-12",
+      "topic": "AAV / LNP delivery",
+      "source": "Molecular Therapy Advances",
+      "title": "A streamlined AAV purification process via engineered affinity tag-assisted liquid-liquid phase separation",
+      "summary": "Reports an engineered AAV-binding affinity tag that drives liquid-liquid phase separation to capture AAV capsids in a simplified, low-cost purification step.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43169410/",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;VERIFY] \u2014 Designed protein that non-covalently binds the AAV capsid: a particle-arm / pan-serotype capsid-binder precedent. Verify AAV-binding affinity and partition claims. Pub 2026-11-12 (newly indexed). PubMed, DOI 10.1016/j.omta.2026.201903"
+    },
+    {
+      "date": "2026-11-13",
+      "topic": "AAV / LNP delivery",
+      "source": "Molecular Therapy Advances",
+      "title": "Neutralizing antibodies against 20 different AAV variants are rare in human cerebrospinal fluid despite high seroprevalences",
+      "summary": "Surveys pre-existing neutralizing antibodies to 20 AAV capsids (including four engineered variants) in human serum and CSF, finding serum capsid tests 37.2% positive but neutralizing antibodies rare in CSF.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43169462/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] \u2014 Cross-reactivity / seroprevalence data across 20 capsids informs the AAV immune barrier (Track A) and pan-serotype capsid-binder cross-reactivity (Track B). Verify the 37.2% figure. Pub 2026-11-13. PubMed, DOI 10.1016/j.omta.2026.201906"
+    },
+    {
+      "date": "2026-09-25",
+      "topic": "Competitive & adjacent landscape",
+      "source": "J Transl Med",
+      "title": "An engineered AAV variant with high-efficiency outer retinal tropism for gene delivery",
+      "summary": "Describes an engineered AAV capsid variant achieving high-efficiency outer-retina/photoreceptor transduction via intravitreal injection.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194117/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:b] \u2014 Capsid-engineering / directed-evolution approach requiring vector engineering: the contrast case to Nautilus's no-vector-engineering positioning. Pub 2026-09-25 (newly indexed). PubMed, DOI 10.1186/s12967-026-09022-z"
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "Binder engineering & structural characterization",
+      "source": "J Control Release",
+      "title": "Epitope-guided albumin-binding nanobody-drug conjugates exploit KRAS-driven macropinocytosis and FcRn recycling for selective tumor targeting",
+      "summary": "Engineers albumin-binding nanobody-drug conjugates and maps the binding epitopes of four anti-albumin VHHs by crosslinking mass spectrometry to exploit KRAS-driven macropinocytosis and FcRn recycling.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172586/",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] \u2014 VHH engineering plus experimental epitope mapping and conjugate (ADC-adjacent) design; relevant to binder engineering/structural characterization. Verify affinity/selectivity claims. Pub 2026-12-11. PubMed, DOI 10.1016/j.jconrel.2026.115630"
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "AI/ML in protein design",
+      "source": "Biochem Biophys Res Commun",
+      "title": "AI-driven prioritization of a non-canonical PMS2 epitope and in silico design of a stabilizing peptide binder for dMMR immunotherapy",
+      "summary": "An in-silico proof-of-concept using the ESM-2 protein language model with physics-based filtering to prioritize a non-canonical PMS2 epitope and design a stabilizing peptide binder for an HLA-A*02:01 target.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166016/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:VERIFY] \u2014 Demonstrates a pLM-driven designed-binder pipeline (Phase-2 capability); computational only, no wet validation, so verify any affinity numbers. Pub 2026-12-09. PubMed, DOI 10.1016/j.bbrc.2026.154952"
+    },
+    {
+      "date": "2026-09-10",
+      "topic": "AI/ML in protein design",
+      "source": "Commun Chem",
+      "title": "De novo designed binders suppress aggregation of Cu/Zn-superoxide dismutase implicated in amyotrophic lateral sclerosis",
+      "summary": "Uses machine-learning-based de novo protein design to create binders that suppress aggregation of ALS-implicated Cu/Zn-superoxide dismutase, with experimental validation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206469/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:VERIFY] \u2014 A de novo binder-design campaign (the Phase-2 designed-binder capability) with wet-lab validation. Verify binding/aggregation effect sizes. Pub 2026-09-10 (newly indexed). PubMed, DOI 10.1038/s42004-026-02200-6"
+    },
+    {
+      "date": "2026-11-09",
+      "topic": "Critical reagents & analytical methods across modalities",
+      "source": "ACS Omega",
+      "title": "Detection of anti-poly(ethylene glycol) IgM in immune serum by oligo(ethylene glycol)-conjugated cello-oligosaccharide assemblies",
+      "summary": "Detects anti-PEG IgM in immune serum using oligo(ethylene glycol)-conjugated cello-oligosaccharide assemblies, finding detection requires OEG chains of at least three ethylene-glycol repeat units.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208295/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;VERIFY] \u2014 Bears on the anti-PEG binder backbone-vs-end-group specificity theme (Phase-1 LNP tool is anti-PEG clone 3.3); the OEG repeat-length dependence is a specificity signal. Verify. Pub 2026-11-09. PubMed, DOI 10.1021/acsomega.6c04925"
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "Regulatory / FDA",
+      "source": "Hum Gene Ther",
+      "title": "CMC Challenges in Gene Therapy Medicinal Product Development in the European Union: Evidence from the Scientific Literature and EMA Regulatory Assessments",
+      "summary": "Reviews Chemistry, Manufacturing and Controls challenges for EU gene-therapy products drawing on recent literature and EMA regulatory assessments.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188879/",
+      "score": 3,
+      "notes": "[TRACK:AB] \u2014 Maps the CMC / analytical and critical-reagent expectations EMA assessors raise for gene-therapy products (Topic 8 context for both tracks). Pub 2026-12-14. PubMed, DOI 10.1177/10430342261514156"
+    },
+    {
+      "date": "2026-08-19",
+      "topic": "Biotools & research tools",
+      "source": "Cytotherapy",
+      "title": "Flow cytometry in cell and gene therapy: principles, practices, and perspectives",
+      "summary": "A narrative review of flow-cytometry best practices across cell- and gene-therapy product development, manufacturing QC, release testing and clinical immunomonitoring.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205230/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Flow-cytometry QC / release-testing methods background (Topic 7 biotools / analytical). Pub 2026-08-19 (newly indexed). PubMed, DOI 10.1016/j.jcyt.2026.102982"
+    },
+    {
+      "date": "2026-11-17",
+      "topic": "Competitive & adjacent landscape",
+      "source": "bioRxiv",
+      "title": "VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering",
+      "summary": "VINCIT, an injectable nanofiber-hydrogel composite, spatially retains AAV or lentiviral vectors and boosts local in-vivo transduction to generate CAR T cells while confining transgene expression versus systemic delivery.",
+      "url": "https://doi.org/10.64898/2026.11.16.767176",
+      "score": 4,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:a] \u2014 A virus-retaining biomaterial that boosts transduction (RetroNectin-class / delivery-enhancer competitor category) and is vector-agnostic across AAV and LV. Preprint, verify in-vivo claims. bioRxiv 2026-11-17, DOI 10.64898/2026.11.16.767176"
     }
   ]
 }
