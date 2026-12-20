@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19",
-  "total": 1056,
+  "generated": "2026-12-20",
+  "total": 1068,
   "articles": [
     {
       "date": "2024-07-01",
@@ -10561,6 +10561,126 @@
       "url": "https://doi.org/10.64898/2026.11.16.767176",
       "score": 4,
       "notes": "[TRACK:A] [FLAG:COMPETITOR:a] \u2014 A virus-retaining biomaterial that boosts transduction (RetroNectin-class / delivery-enhancer competitor category) and is vector-agnostic across AAV and LV. Preprint, verify in-vivo claims. bioRxiv 2026-11-17, DOI 10.64898/2026.11.16.767176"
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "AI/ML in protein design",
+      "source": "Nature Communications",
+      "title": "Powering next-generation synthetic biology by de novo protein design",
+      "summary": "Review mapping current de novo protein design methods (RFdiffusion, BindCraft, and sequence-conditioned design for structureless/disordered targets) for building binders against predefined epitopes.",
+      "url": "https://www.nature.com/articles/s41467-026-80023-8",
+      "score": 3,
+      "notes": "[TRACK:AB] \u2014 Capability-landscape review of the de-novo binder-design toolchain Phase 2 depends on to replace the literature tool binders (AAVX VHH, anti-PEG 3.3); covers RFdiffusion/BindCraft structure-guided design plus sequence-conditioned routes for targets lacking a crystal structure. Relevant to both engager arms (Track A) and route-P binders (Track B). ~13 days old per search index."
+    },
+    {
+      "date": "2026-10-01",
+      "topic": "AI/ML in protein design",
+      "source": "arXiv (preprint)",
+      "title": "Agent-guided epitope excision enables economical de novo binder design",
+      "summary": "Preprint proposing an agent-guided epitope-excision workflow to lower the compute/experimental cost of de novo binder design campaigns.",
+      "url": "https://arxiv.org/abs/2610.33195",
+      "score": 3,
+      "notes": "[TRACK:AB] [VERIFY] \u2014 Bears on Phase 2 de-novo binder economics (cost-per-campaign for designing owned particle-arm/cell-arm binders). arXiv preprint, Oct 2026 (day approximate = month-level; not peer-reviewed). VERIFY exact date and any success-rate/cost figures against the source before use."
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Critical reagents & analytical methods across modalities",
+      "source": "J Chromatogr A",
+      "title": "Platform analytical approach for lipid identification and quantitation in mRNA-LNP drug products using UHPLC-CAD",
+      "summary": "Describes a platform UHPLC with charged-aerosol-detection method to identify and quantify the lipid components of mRNA-LNP drug products.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211228/",
+      "score": 4,
+      "notes": "[TRACK:B] - platform lipid ID/quant method for mRNA-LNP; relevant to Track B LNP characterization/CQA and potency-assay reagent choices."
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "AAV / LNP delivery",
+      "source": "Adv Mater",
+      "title": "Rational Design of Hydroxylamine-Linked Ionizable Lipid Improves Antigen-Presenting Cell mRNA Delivery and Antitumor Vaccine Efficacy",
+      "summary": "Reports a rationally designed hydroxylamine-linked ionizable lipid that improves mRNA delivery to antigen-presenting cells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196393/",
+      "score": 3,
+      "notes": "[TRACK:A] - LNP-reformulation/ionizable-lipid delivery route; context for the engager's drop-in, no-reformulation positioning."
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Competitive & adjacent landscape",
+      "source": "Hum Gene Ther",
+      "title": "Progress in Gene-Therapy Drug Development in China: From the AAV Vector Platform to the First Domestically Developed Hemophilia B Product and Future Perspectives",
+      "summary": "Reviews the trajectory of China's AAV gene-therapy vector development through its first domestic hemophilia B product.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212741/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:b] - AAV vector-platform landscape review; competitive/adjacent context for capsid & vector development."
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "AI/ML in protein design",
+      "source": "Nat Methods",
+      "title": "An efficient, effective and interpretable protein language model using sparse experts",
+      "summary": "Introduces a sparse-expert protein language model aimed at efficiency, performance and interpretability.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206570/",
+      "score": 3,
+      "notes": "[TRACK:B] - foundational protein-LM tooling underpinning Track B designed-binder capability."
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "AI/ML in protein design",
+      "source": "Nat Struct Mol Biol",
+      "title": "Multimodal large language model enables protein function prediction",
+      "summary": "Presents a multimodal large language model that predicts protein function beyond discrete categories.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206546/",
+      "score": 3,
+      "notes": "[TRACK:B] - protein-LM function-prediction capability relevant to prioritizing designed-binder targets."
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Competitive & adjacent landscape",
+      "source": "Biol Open",
+      "title": "Efficient ex vivo lentiviral transduction of primary human basal epithelial stem/progenitor cells using enhancers with translational potential",
+      "summary": "Reports transduction-enhancer reagents that boost ex vivo lentiviral gene transfer to human basal epithelial stem/progenitor cells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209149/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:a] - transduction-enhancer / delivery-boosting reagent, the status-quo competitor category to the particle engager."
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "Critical reagents & analytical methods across modalities",
+      "source": "ACS Sens",
+      "title": "Electrostatic Control of Antibody Immobilization Significantly Enhances Linearity and Reliability in Label-Free Electrochemical Impedance Spectroscopy Biosensors",
+      "summary": "Shows that controlling antibody immobilization electrostatically improves linearity and reliability of label-free impedance immunosensors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164742/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:DEFICIENCY] - named failure mode: inconsistent antibody immobilization degrades linearity/reliability of label-free EIS immunosensors; bears on reliability of binder-based analytical reagents."
+    },
+    {
+      "date": "2026-11-12",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "Biomolecular design through latent reasoning with RFD4-Proteina",
+      "summary": "Preprint describing an RFdiffusion-successor (RFD4/Proteina) approach to biomolecular design via latent reasoning.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766037v1",
+      "score": 3,
+      "notes": "[TRACK:B] - next-gen diffusion/generative design method directly relevant to Phase 2 de novo binder design."
+    },
+    {
+      "date": "2026-10-19",
+      "topic": "Binder engineering & structural characterization",
+      "source": "bioRxiv",
+      "title": "A rapid, automation-friendly, cell-free and purification-free pipeline for binding and kinetic characterisation of de novo designed binders with high quality standardised per-design data",
+      "summary": "Preprint presenting a cell-free, purification-free pipeline for standardized binding and kinetic characterisation of de novo designed binders.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.19.759856v1",
+      "score": 3,
+      "notes": "[TRACK:AB] - standardized binding/kinetic characterisation workflow for de novo binders; relevant to the engager's BLI particle-arm go/no-go and Track B binder QC."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "Designing de-novo proteins with low host-cell toxicity through protein language model screening",
+      "summary": "Preprint using protein-language-model screening to design de novo proteins with reduced host-cell toxicity.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771467v1",
+      "score": 3,
+      "notes": "[TRACK:B] - developability/expression signal (host-cell toxicity screening) for designed binders."
     }
   ]
 }
