@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20",
-  "total": 1068,
+  "generated": "2026-12-21",
+  "total": 1075,
   "articles": [
     {
       "date": "2024-07-01",
@@ -10681,6 +10681,76 @@
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771467v1",
       "score": 3,
       "notes": "[TRACK:B] - developability/expression signal (host-cell toxicity screening) for designed binders."
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "Partial and modular design of protein binders with PartialCraft",
+      "summary": "Introduces PartialCraft, a method for partial and modular de novo design of protein binders that lets a binder be built or extended in parts rather than as a single whole.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771309v1",
+      "score": 4,
+      "notes": "[TRACK:B] \u2014 Modular/partial de novo binder design is the Phase 2 capability (replacing literature tool sequences with de novo binders); the modular build mirrors the engager's modular arm architecture."
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "Zero-parameter protein binding energetics from dynamics with SOLARIS",
+      "summary": "Presents SOLARIS, a parameter-free approach for estimating protein-protein binding energetics directly from molecular dynamics.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774847v1",
+      "score": 4,
+      "notes": "[TRACK:AB] [VERIFY] \u2014 Parameter-free affinity/energetics prediction bears on Track A's primary BLI particle-arm go/no-go and on Track B binder affinity prediction; predictive-accuracy claims need source check."
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "Bindability of intrinsically disordered regions probed by de novo binder design",
+      "summary": "Uses de novo binder design to probe which intrinsically disordered regions can be bound, mapping the designability limits for disordered targets.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772011v1",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Which targets a designed protein can bind informs the buildable (class-P) gate for Track B candidate selection."
+    },
+    {
+      "date": "2026-11-26",
+      "topic": "Binder engineering & structural characterization",
+      "source": "bioRxiv",
+      "title": "Generalizable strategy for designing helical binders rigidly fused to large protein cages with disulfide bonds",
+      "summary": "Describes a generalizable strategy for de novo designing helical binders rigidly fused to large protein cages through engineered disulfide bonds.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769080v1",
+      "score": 3,
+      "notes": "[TRACK:A] \u2014 Rigid binder-to-scaffold fusion via disulfides is relevant to the modular engager's arm-linker architecture."
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "Modular Synthesis of Piperazine-Based Ionizable Lipids for mRNA and siRNA Delivery",
+      "summary": "Reports a modular series of piperazine-based ionizable lipids with tunable ethylene-glycol count and tail length for mRNA and siRNA lipid-nanoparticle delivery.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183039/",
+      "score": 3,
+      "notes": "[TRACK:A] \u2014 New ionizable-lipid chemistry; background for the LNP particle class (Nautilus targets unmodified LNP, so not directly actionable). DOI 10.1021/acs.langmuir.6c05831 (PubMed)."
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "Development of an Archaeal Lipid-Based Nanocarrier Platform: Chemical Modification, Structural Characterization, and Stability Testing",
+      "summary": "Develops a modular archaeal tetraether-lipid nanocarrier platform and characterizes its structure and membrane stability for nucleic-acid delivery.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124830/",
+      "score": 3,
+      "notes": "[TRACK:A] \u2014 Novel lipid nanocarrier with structural/stability characterization; background on LNP characterization. DOI 10.1021/acs.langmuir.6c02720 (PubMed)."
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "Challenges, advances, and path-forward in upstream bioprocessing for enhancing recombinant AAV production",
+      "summary": "Reviews upstream-bioprocessing determinants of rAAV genome packaging and full-capsid formation as a driver of manufacturing cost and empty-capsid burden.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179475/",
+      "score": 3,
+      "notes": "[TRACK:A] \u2014 AAV upstream production review touching empty/partial-capsid burden; background for the AAV particle class. DOI 10.1007/s00449-026-03477-6 (PubMed)."
     }
   ]
 }
