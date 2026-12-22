@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21",
-  "total": 1075,
+  "generated": "2026-12-22",
+  "total": 1099,
   "articles": [
     {
       "date": "2024-07-01",
@@ -10700,7 +10700,7 @@
       "summary": "Presents SOLARIS, a parameter-free approach for estimating protein-protein binding energetics directly from molecular dynamics.",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774847v1",
       "score": 4,
-      "notes": "[TRACK:AB] [VERIFY] \u2014 Parameter-free affinity/energetics prediction bears on Track A's primary BLI particle-arm go/no-go and on Track B binder affinity prediction; predictive-accuracy claims need source check."
+      "notes": "[TRACK:AB] [FLAG:VERIFY] \u2014 Parameter-free affinity/energetics prediction bears on Track A's primary BLI particle-arm go/no-go and on Track B binder affinity prediction; predictive-accuracy claims need source check."
     },
     {
       "date": "2026-12-07",
@@ -10751,6 +10751,246 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43179475/",
       "score": 3,
       "notes": "[TRACK:A] \u2014 AAV upstream production review touching empty/partial-capsid burden; background for the AAV particle class. DOI 10.1007/s00449-026-03477-6 (PubMed)."
+    },
+    {
+      "date": "2026-10-06",
+      "topic": "Competitive & adjacent landscape",
+      "source": "bioRxiv",
+      "title": "Machine learning-assisted directed evolution yields dramatic improvement on novel AAV engineering task",
+      "summary": "ML-guided directed evolution is reported to substantially outperform standard directed evolution on an AAV capsid manufacturing-efficiency objective.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.06.757046v1",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:COMPETITOR:b;VERIFY] \u2014 Capsid directed-evolution competitor category (b): requires vector engineering, unlike NL's drop-in reagent; abstract cites ~41-fold vs ~3-fold manufacturing-efficiency gain (unverified, check source)."
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "Competitive & adjacent landscape",
+      "source": "BioPharm International",
+      "title": "Viral Vector CDMO Genezen Joins Franklin Biolabs in Gene Therapy Pact",
+      "summary": "Viral-vector CDMO Genezen and preclinical CRO Franklin Biolabs announced a non-exclusive collaboration to give developers combined analytical and vector-manufacturing services.",
+      "url": "https://www.biopharminternational.com/view/viral-vector-cdmo-genezen-franklin-biolabs-gene-therapy-pact",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:] \u2014 CRO/CDMO vendor-landscape signal (topic 4); analytical + vector-manufacturing bundling is the kind of service channel a critical-reagent product would sell alongside."
+    },
+    {
+      "date": "2026-08-01",
+      "topic": "AI/ML in protein design",
+      "source": "arXiv",
+      "title": "Natural-Language-Guided Generator-Agnostic Shortlisting for Protein Binder Design",
+      "summary": "Proposes a generator-agnostic layer that ranks and shortlists de novo binder designs rather than generating them, aiming to raise downstream hit rates.",
+      "url": "https://arxiv.org/abs/2608.20755",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:] \u2014 Phase-2 relevance: a triage/ranking layer usable on top of any binder generator (RFdiffusion, Boltz) to cut the experimental screen for de novo particle-arm binders."
+    },
+    {
+      "date": "2026-07-09",
+      "topic": "Competitive & adjacent landscape",
+      "source": "Molecular Therapy (PMC)",
+      "title": "Co-delivery of lentiviral vectors and Cas9-containing virus-like particles enables rapid, scalable manufacture of gene-edited CAR T cells",
+      "summary": "St. Jude group reports RetroNectin-based co-delivery of lentivirus and Cas9 VLPs for one-step gene-edited CAR-T manufacture, with RetroNectin enhancing transduction across vector types.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13446315/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:a;IP;VERIFY] \u2014 Directly feeds the RetroNectin-analogy positioning: a fibronectin-fragment enhancer acting largely independent of pseudotype (vendor cites 86-fold vs Polybrene, unverified); precedent for a drop-in, vector-agnostic enhancer reagent."
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "Ionizable lipids with unsaturated spacers and branched tails vaccinate mice efficiently with low toxicity after intravenous administration",
+      "summary": "A new class of spleen-transfecting ionizable lipids (UB-lipids) gives efficient IV mRNA vaccination with markedly lower inflammatory response than standard ionizable lipids.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223479/",
+      "score": 3,
+      "notes": "[TRACK:A] \u2014 New ionizable-lipid chemistry; LNP delivery landscape context for the LNP-particle arm, not the engager's drop-in claim."
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Design of Covalent Nanobodies Containing Latent, Genetically Encoded beta-Lactam Amino Acids",
+      "summary": "A genetically encoded latent beta-lactam non-canonical amino acid yields covalent nanobodies with enhanced stability and target-specific reactivity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124378/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Expands the engineered-binder toolbox (covalent nanobodies via genetic code expansion); relevant to binder-engineering capability."
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Generation and Preclinical Evaluation of a Novel HER2-Targeting Nanobody for Radiotheranostic Applications",
+      "summary": "A camelid-derived HER2 nanobody (BG78) was isolated and characterized for stability, structure, binding, internalization and localization for radiotheranostics.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147055/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Example nanobody discovery-plus-structural/binding-characterization workflow; methodological reference for binder engineering."
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Multispecific nanobody degraders co-deplete membrane receptors and enable targeted delivery of diverse payloads",
+      "summary": "A modular trispecific nanobody-Fc chassis (MINDS) co-engages multiple membrane receptors to drive lysosomal co-depletion and deliver diverse intracellular payloads.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167297/",
+      "score": 4,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:e] \u2014 Modular multi-arm nanobody chassis for receptor-targeted payload delivery; architecture precedent / adjacent approach to the bispecific engager."
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Engineered nanobodies target endogenous digitalis-like substances to enhance antitumour immunity and inhibit metastasis in mice",
+      "summary": "Nanobodies were engineered to bind endogenous digitalis-like (small-molecule) substances, demonstrating engineerable single-domain binders against hapten-like targets.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212288/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE] \u2014 Nanobody raised against a small-molecule-like target; methodological analogy for ADC payload-class binders. Relevance is by analogy, not direct."
+    },
+    {
+      "date": "2026-11-26",
+      "topic": "Critical reagents & analytical methods",
+      "source": "PubMed",
+      "title": "Developing an optimal reporter potency assay for anti-CD3 x CD20 bispecific therapeutic antibodies",
+      "summary": "FDA/CDER authors developed and qualified Jurkat gene-reporter potency assays (NFAT, NF-kB, AP-1) for anti-CD3 bispecifics, with the AP-1 reporter best at detecting heat-stress-induced potency loss.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085598/",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] \u2014 FDA-authored reporter-gene potency method for bispecifics; informs potency-assay design for the bispecific engager (Track A) and reporter-assay methodology (Track B). Carries qualification claims to check. Epub 2026-11-26."
+    },
+    {
+      "date": "2026-10-15",
+      "topic": "Biotools & research tools",
+      "source": "Benchling",
+      "title": "Benchling Launches AI Connectors to Power Data Ecosystem",
+      "summary": "Benchling announced AI connectors and expanded data-ecosystem products to link its ELN/LIMS with external AI models and data clouds.",
+      "url": "https://www.benchling.com/news/benchling-launches-ai-connectors-to-power-data-ecosystem",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Benchling platform/AI-connector expansion; relevant to the planned Benchling LIMS/ELN migration. Date per secondary sources (2026); confirm exact release date."
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed",
+      "title": "Ligand-Mimetic De Novo Protein Binders Recapitulate Native Immune Receptor Recognition and Signaling",
+      "summary": "Deep learning plus rational interface design produced de novo helical binders to CD28 and LFA-1 that engage the native receptor interfaces, with the CD28 binder reaching ligand-comparable affinity and activating the receptor in a reporter-cell assay.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222422/",
+      "score": 5,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] \u2014 De novo cell-surface-receptor binders with tunable affinity are a direct Phase-2 capability and a precedent for an engineered cell-arm that engages unmodified receptors; VERIFY the ligand-comparable CD28 affinity claim against the paper. DOI 10.1021/acs.nanolett.6c04434"
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "Critical reagents & analytical methods",
+      "source": "PubMed",
+      "title": "High-throughput proteomics identifies conserved spatiotemporal responses of HEK293 cells to rAAV production",
+      "summary": "Expression and subcellular spatial proteomics of HEK293 cells producing rAAV2/6.2/8 quantified over 7,000 proteins and found a conserved host-cell response (S-phase accumulation, DNA-damage, ribosome biogenesis, lipid metabolism, ECM) across serotypes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223374/",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;VERIFY] \u2014 Maps the HEK293 host-cell-protein landscape of AAV manufacturing, the evidence base for a defined recombinant anti-HCP reagent (polyclonal-anti-HCP-replacement theme); VERIFY the >7,000-protein figure. DOI 10.1016/j.mcpro.2026.101735"
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Improved affinity and stability of synthetic human VL single-domain antibodies are accompanied by increased polyreactivity",
+      "summary": "Affinity-maturing synthetic human VL single-domain antibodies against EGFR improved affinity, stability and aggregation resistance but made them polyreactive, showing affinity gains came at the cost of specificity and manufacturability.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212013/",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:DEFICIENCY] \u2014 Named developability failure mode: affinity/stability maturation drives polyreactivity, degrading specificity and manufacturability \u2014 directly relevant to Phase-2 de novo binder engineering. DOI 10.1016/j.jbc.2026.113869"
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "Critical reagents & analytical methods",
+      "source": "PubMed",
+      "title": "Levels of Evidence in Nanobody-Based Biosensing: Recognition Engineering, Stability, and the Reporting of Analytical Validation",
+      "summary": "A structured review of nanobody-biosensing studies found no study tested one binder both in solution and in its assembled device, validation fields were seldom reported, and in the cleanest matched pair the more stress-tolerant reagent was 3.5-fold less sensitive.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218902/",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:DEFICIENCY;VERIFY] \u2014 Documents a reporting/validation deficiency in nanobody biosensing (solution-to-device transfer assumed; stability-sensitivity trade-off) \u2014 the analytical-CMC rigor gap the company's lens exploits; VERIFY the 3.5-fold and study-count figures. DOI 10.1080/10408347.2026.2777885"
+    },
+    {
+      "date": "2026-11-23",
+      "topic": "Critical reagents & analytical methods",
+      "source": "PubMed",
+      "title": "A sequence-to-function model to predict T7 transcription rates and redesign T7 expression systems with lowered production of immunogenic RNA byproducts",
+      "summary": "A sequence-to-function model (T7 Promoter Calculator) trained on 11,588 promoter sequences predicts transcription from canonical and cryptic sites (R2=0.80) and was used to re-engineer a therapeutic-RNA expression system, cutting antisense-RNA byproduct 14.5-fold and doubling full-length mRNA purity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190384/",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;VERIFY] \u2014 Bears on the anti-dsRNA/J2-replacement theme: reduces immunogenic dsRNA/antisense byproducts at the source, framing the dsRNA CQA a detection reagent would monitor; VERIFY R2=0.80, 14.5-fold and 2-fold figures. DOI 10.1093/nar/gkag1384"
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Drug-like bispecific antibodies with high affinity, diversity, developability and functionality directly from next-generation common light chain libraries",
+      "summary": "A developability-optimized common-light-chain antibody library yielded diverse, well-expressing HER2 and HER3 binders that assembled into functional HER2xHER3 bispecifics, addressing light-chain mispairing and downstream-optimization burden.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218071/",
+      "score": 4,
+      "notes": "[TRACK:AB] \u2014 Common-light-chain route to developable bispecific building blocks is directly applicable to engineering the bispecific engager's two arms and avoiding chain-pairing/optimization burden. DOI 10.1080/19420862.2026.2779553"
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed",
+      "title": "AlphaFold-Based Optimization of a Single-Domain Antibody Targeting Abeta42",
+      "summary": "An AlphaFold-guided strategy recast paratope-epitope recognition as a folding problem by grafting candidate CDR3 and target-epitope sequences onto a beta-hairpin scaffold and screening on a mean sub-pLDDT score to optimize single-domain antibodies against a short disordered epitope.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222089/",
+      "score": 4,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] \u2014 AF-guided affinity optimization for disordered epitopes is a Phase-2 computational binder-engineering capability (pairs with the AF3/CD21 maturation item from 12-18); VERIFY the sub-pLDDT screening-metric performance. DOI 10.1021/acschembio.6c00672"
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Beyond the Thiol: Empowering Phage Display through Chemical, Enzymatic, and Genetic Alterations of Diverse Functional Groups",
+      "summary": "A review of phage-display library chemistries beyond disulfide cyclization for generating non-natural, cyclized and chemically modified peptide ligands with improved metabolic stability, potency and resistance to reducing conditions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204883/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE] \u2014 Route-M enabling toolkit: expanded phage-display chemistries for constrained/non-natural macrocyclic-peptide binder discovery. DOI 10.1021/acschembio.6c00892"
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed",
+      "title": "Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA",
+      "summary": "Computational protein design plus an E. coli coexpression screen of an 86-member focused library identified miniprotein inhibitors that blocked the membrane efflux transporter NorA in cells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222641/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 De novo computational design of buildable class-P miniprotein binders against a membrane transporter demonstrates the Phase-2 binder-design workflow on a hard target. DOI 10.1021/jacs.6c04842"
+    },
+    {
+      "date": "2026-09-01",
+      "topic": "Critical reagents & analytical methods",
+      "source": "PubMed",
+      "title": "The mRNA m7G cap in vaccine development: a descriptive review of cap biology, engineering strategies, and immunological consequences",
+      "summary": "A review of 5' m7G-cap biology and engineered cap chemistries (ARCA, enzymatic capping) and how cap structure affects eIF4E binding, decapping, and IFIT-mediated innate discrimination of therapeutic mRNA.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217387/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE] \u2014 Background for the Cap0/Cap1-discrimination mRNA-capping-analytics theme (a defined cap-state binder/reagent target); newly indexed (epub 2026-09). DOI 10.1016/j.omtn.2026.103080"
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Nanobody-based affinity tools for probing dysferlin and its interactome",
+      "summary": "A set of high-affinity (nanomolar, further improved by dimerization) single-domain antibodies against dysferlin matched established monoclonals in immunohistochemistry and enabled affinity isolation of dysferlin and its interactors, addressing a limited existing antibody repertoire.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222358/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Worked example of defined recombinant single-domain binders replacing a scarce/limited antibody reagent (the reagent-replacement pattern behind the Track-B target search). DOI 10.1371/journal.pone.0364496"
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "Critical reagents & analytical methods",
+      "source": "PubMed",
+      "title": "Multidimensional Nontargeted Framework Enables Deep Catabolic Profiling of Cleavable and Noncleavable Antibody-Drug Conjugates In Vitro by LC-HRMS for Preclinical Evaluation",
+      "summary": "An untargeted LC-HRMS workflow using liver-S9 incubation (plus pronase digestion for noncleavable linkers) profiled catabolites of two model ADCs to assess linker/payload stability.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222419/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;VERIFY] \u2014 Bears on the ADC free-drug/payload-class bioanalysis theme (what an ADC payload-class binder reagent would complement); VERIFY the model-ADC and assay specifics. DOI 10.1021/acs.analchem.6c06103"
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Investigating pancreatic beta cell membrane epitopes using unbiased cell-based Fab-phage display",
+      "summary": "Unbiased cell-based Fab-phage display on intact MIN6 beta-cells isolated three Fab clones binding native plasma-membrane epitopes, demonstrating antibody-fragment discovery against cell-surface targets in their native cellular context.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202824/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Unbiased discovery of binders to native cell-surface epitopes on unmodified cells; method relevant to generating the engager's cell-arm against receptors on live target cells. DOI 10.1080/19382014.2026.2732527"
     }
   ]
 }
