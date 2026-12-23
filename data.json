@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22",
-  "total": 1099,
+  "generated": "2026-12-23",
+  "total": 1115,
   "articles": [
     {
       "date": "2024-07-01",
@@ -10991,6 +10991,166 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43202824/",
       "score": 3,
       "notes": "[TRACK:B] \u2014 Unbiased discovery of binders to native cell-surface epitopes on unmodified cells; method relevant to generating the engager's cell-arm against receptors on live target cells. DOI 10.1080/19382014.2026.2732527"
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "Phosphonate engineering of ionizable lipids reprograms organ tropism for extrahepatic mRNA delivery",
+      "summary": "Phosphonate-modified ionizable lipids shifted LNP-mRNA expression toward lung and spleen, with a lead formulation reported to far exceed an SM102 spleen benchmark.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227865/",
+      "score": 4,
+      "notes": "[TRACK:A] [FLAG:VERIFY] \u2014 Status-quo tropism change still reformulates the lipid/vector, supporting the engager thesis that retargeting today requires reformulation (~17-fold splenic claim to verify)."
+    },
+    {
+      "date": "2026-11-28",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "Biological barriers and material design principles for productive intracellular delivery of nucleic acid therapeutics",
+      "summary": "Review mapping particle size, surface chemistry, ligand presentation and ionizable-lipid apparent pKa to productive cytosolic delivery versus mere uptake or endosomal escape.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150957/",
+      "score": 3,
+      "notes": "[TRACK:A] \u2014 Background on endosomal-escape and ligand-presentation determinants relevant to particle-engager delivery mechanism."
+    },
+    {
+      "date": "2026-12-19",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "Investigating the Impact of Manufacturing Flow Rate on the Performance and Mechanism of Tunable mRNA Polymeric Nanoparticles",
+      "summary": "Changing microfluidic total flow rate altered the physicochemical properties, uptake, endosomal escape and in vivo expression of mRNA polymeric nanoparticles.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216109/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Manufacturing-parameter sensitivity as a CQA signal; the kind of process-driven variability an analytical/characterization reagent must resolve."
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "The role of aptamers in rare genetic diseases: active targeting for gene delivery and aberrant protein inhibition",
+      "summary": "Review positioning synthetic nucleic-acid aptamers as small active-targeting ligands for extrahepatic gene delivery, noting none has yet reached late-stage testing outside the liver.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205463/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:e] \u2014 Receptor-targeting/pre-targeting delivery ligands as an alternative route to the particle-engager Cell-Arm concept."
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "Large-effect destabilizing mutations predict \u03a6X174 inviability, but no single model predicts all mutational outcomes",
+      "summary": "Mutational scanning of a bacteriophage capsid protein found large destabilizing substitutions near-universally lethal, but no single predictor (FoldX, PyRosetta, substitution matrices) forecast viability across all mutations.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43220438/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:STRUCTURE] \u2014 Capsid insertion/mutation-tolerance prediction limits; caveat: evidence is \u03a6X174 phage capsid, not AAV, so generalization to AAV insertion sites is unproven."
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Imidazolium Stapling Enhances the Cellular Uptake of Peptides",
+      "summary": "Lys\u2013Lys imidazolium stapling, compatible with solid-phase synthesis, increased cellular uptake of macrocyclic peptides across several scaffolds.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168175/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE] \u2014 Route-M constrained-peptide stapling chemistry relevant to buildable macrocycle reagent candidates."
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed",
+      "title": "Toxin-neutralizing therapeutics to treat C. difficile disease: A template for enteric antitoxins",
+      "summary": "Review of engineered protein binders, host-directed inhibitors and generative/de novo-designed agents that intercept defined steps of toxin intoxication.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191125/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Worked examples of de novo/generative binder design against a defined protein target (Phase-2 binder-design capability)."
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed",
+      "title": "Predictive modeling of clinical immunogenicity in the early stages of drug development",
+      "summary": "ML (including protein-language-model embeddings) and QSP models for antibody anti-drug-antibody risk reached only modest accuracy, with epitope-content features carrying most of the signal.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162156/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] \u2014 Realism check on developability/immunogenicity prediction for designed binders (best model ~78% accuracy / 53% precision to verify)."
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed",
+      "title": "Development and calibration of a sequence-specific coarse-grained model for concentrated antibody solutions",
+      "summary": "A sequence-specific coarse-grained model reproduced the correct qualitative ranking of two antibodies' diffusion behavior but not absolute values, as a step toward in silico formulation screening.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150723/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 In silico developability (viscosity/aggregation) prediction relevant to screening designed binders before expression."
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Generation and optimization of anti-CD8\u03b1/LAG3 bispecific antibodies for selective depletion of activated CD8+ T cells",
+      "summary": "Tuning the affinity of the CD8\u03b1-binding arm of an IgG-like bispecific shifted selectivity toward LAG3+CD8+ cells through combined avidity and affinity control.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188680/",
+      "score": 3,
+      "notes": "[TRACK:A] \u2014 Affinity-tuning of one arm of a bispecific for selectivity parallels engager Cell-Arm design trade-offs."
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "Critical reagents & analytical methods",
+      "source": "PubMed",
+      "title": "Targeting V8 Protease from Staphylococcus aureus Using a Hagfish VLRB-Based Ccombody",
+      "summary": "A VLRB-based ccombody selected by phage display bound recombinant and commercial S. aureus V8 protease with reported nanomolar affinity by BLI and inhibited its proteolytic activity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176296/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:VERIFY] \u2014 Worked example of a defined, sequence-definable scaffold binder (route-P) against a protein target, characterized by ELISA/BLI (nanomolar, 2:1 model to verify)."
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "Critical reagents & analytical methods",
+      "source": "PubMed",
+      "title": "Efficient Recombinant Production of Nipah Virus Glycoprotein, its Purification, Biophysical, and Functional Characterization",
+      "summary": "Recombinant Nipah G ectodomain was produced and characterized for folding, stability and oligomeric state by CD, DSC, SEC and negative-stain EM, with antigenicity confirmed by ELISA, co-IP and BLI against neutralizing mAbs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117486/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Template multi-method characterization of a recombinant protein reagent and its binders (BLI/ELISA/DSC/SEC) relevant to critical-reagent qualification."
+    },
+    {
+      "date": "2026-11-30",
+      "topic": "Critical reagents & analytical methods",
+      "source": "PubMed",
+      "title": "Immune experience status shapes T cell-driven IFN-\u03b3 functional readouts",
+      "summary": "Host immune composition shifted IFN-\u03b3 ELISpot spot counts roughly ten-fold at equal cell input and changed the usable linear range and optimal stimulation time.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207199/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:VERIFY] \u2014 Cell-based potency/ELISpot assay-design signal (sample-dependent dynamic range; ~10-fold claim to verify)."
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Critical-reagent deficiency signals",
+      "source": "PubMed",
+      "title": "Mechanistic modeling of the impact of resin material attributes on cation exchange chromatography for monoclonal antibody purification",
+      "summary": "A Cytiva/Merck study showed chromatography resin lot-to-lot variability in ligand density and porosity shifts mAb polishing performance, with a colloidal-particle-adsorption model predicting across lots without recalibration.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216574/",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:DEFICIENCY] \u2014 Named failure mode: CEX resin lot-to-lot variability in ligand density/porosity moving purification outside normal specs; a documented critical-reagent deficiency with a modeling mitigation."
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Critical-reagent deficiency signals",
+      "source": "PubMed",
+      "title": "Computational tools for design and validation of peptide-directed antibodies",
+      "summary": "NIH describes an updated AbDesigner and a Virtual Western Blot resource to guide immunizing-peptide selection and judge antibody specificity and efficacy before and after production.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139007/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:DEFICIENCY] \u2014 Addresses antibody specificity/validation failure modes underpinning the reproducibility and recombinant-replacement thesis."
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Critical-reagent deficiency signals",
+      "source": "PubMed",
+      "title": "Characterization of monoclonal antibodies against TP53 deposited with DSHB",
+      "summary": "Knockout-validated characterization of renewable anti-TP53 monoclonal antibodies across immunoblot, IP and immunofluorescence identified clones selective in different assays.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43096106/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE] \u2014 Research-antibody reproducibility and renewable/defined replacements for ill-defined antisera (register theme: recombinant replacement for polyclonal reagents)."
     }
   ]
 }
