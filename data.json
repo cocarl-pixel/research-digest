@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23",
-  "total": 1115,
+  "generated": "2026-12-24",
+  "total": 1120,
   "articles": [
     {
       "date": "2024-07-01",
@@ -11151,6 +11151,56 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43096106/",
       "score": 3,
       "notes": "[TRACK:B] [FLAG:CANDIDATE] \u2014 Research-antibody reproducibility and renewable/defined replacements for ill-defined antisera (register theme: recombinant replacement for polyclonal reagents)."
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "De novo designed protein binders for programmable control of biomolecular condensates",
+      "summary": "Reports de novo designed protein binders that give programmable control over biomolecular condensates.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775121v1",
+      "score": 4,
+      "notes": "[TRACK:AB] \u2014 de novo binder design against a new target class (condensates); direct Phase-2 de-novo-binder capability for the engager arms and a buildable class-P demonstration. Scout flag only."
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "De novo designed protein induces p53-mediated anticancer activity",
+      "summary": "A de novo designed protein induces p53-mediated anticancer activity, demonstrating functional de novo protein design against an intracellular pathway.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775093v1",
+      "score": 3,
+      "notes": "[TRACK:AB] \u2014 functional de novo protein design demonstration; background on the reach of the buildable class-P / Phase-2 design stack."
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Desulfurative C-C Coupling for Visible-Light-Driven Peptide Macrocyclization and Bicyclization",
+      "summary": "Reports a visible-light photocatalytic desulfurative C-C coupling method for stereoretentive peptide macrocyclization and bicyclization.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230826/",
+      "score": 4,
+      "notes": "[TRACK:B] [MACROCYCLE] \u2014 new macrocyclization/bicyclization construction chemistry; route-M (constrained-peptide) build capability, in scope since the 2026-09-16 buildable-gate widening."
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "An Engineered Neurotropic AAV Capsid Enables Widespread CNS Gene Delivery via Intra-CSF Dosing in Nonhuman Primates",
+      "summary": "An engineered neurotropic AAV capsid achieves widespread CNS gene delivery via intra-CSF dosing in nonhuman primates.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229555/",
+      "score": 4,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:b] \u2014 capsid-engineering (vector-engineering) CNS approach with an NHP result; the distinct competitor category the engager platform avoids (works on unmodified vectors)."
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "Critical reagents & analytical methods",
+      "source": "PubMed",
+      "title": "Hyaluronic acid-lipid liposomes retain pharmacokinetic and tumor delivery performance under pre-existing anti-polyethylene glycol antibody-positive conditions",
+      "summary": "Hyaluronic acid-lipid liposomes retain pharmacokinetics and tumor delivery under pre-existing anti-PEG antibody-positive conditions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225099/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 documents the anti-PEG antibody / accelerated-blood-clearance challenge relevant to the anti-PEG-binder reagent theme and to the engager LNP particle-arm (anti-PEG clone 3.3) context."
     }
   ]
 }
