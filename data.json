@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24",
-  "total": 1120,
+  "generated": "2026-12-25",
+  "total": 1125,
   "articles": [
     {
       "date": "2024-07-01",
@@ -11201,6 +11201,56 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43225099/",
       "score": 3,
       "notes": "[TRACK:B] \u2014 documents the anti-PEG antibody / accelerated-blood-clearance challenge relevant to the anti-PEG-binder reagent theme and to the engager LNP particle-arm (anti-PEG clone 3.3) context."
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "AI/ML in protein design",
+      "source": "Protein Sci",
+      "title": "Integrating generative and predictive models with mRNA display to generate and prioritize novel high-affinity peptides",
+      "summary": "Combines denoising-diffusion generative models with predicted binding free energies and mRNA display to generate and prioritize novel high-affinity peptide ligands.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229528/",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE;VERIFY] - generative DDIM + mRNA display + dG-prediction to build/rank high-affinity peptide binders; directly bears on Phase-2 de novo binder capability on the constrained-peptide / macrocycle (route-M) path (Protein Sci Jan-2027 issue, indexed Dec-2026)."
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "Critical reagents & analytical methods across modalities",
+      "source": "Adv Mater",
+      "title": "Quantitative Cryogenic Orbitrap Secondary Ion Mass Spectrometry for Structural Characterization of Lipid Nanoparticles",
+      "summary": "Describes Q-Cryo-OrbiSIMS, reported as the first unlabeled quantification of lipid-nanoparticle surface molecular composition and lipid orientation, to relate LNP composition to potency and tropism.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234795/",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:VERIFY] - LNP surface molecular composition / lipid-orientation quantification; bears on Track B LNP CQA characterization and the ligand-density / 'count ligands displayed on a targeted particle' candidate theme (characterization context, not itself a buildable binder)."
+    },
+    {
+      "date": "2026-11-30",
+      "topic": "Binder engineering & structural characterization",
+      "source": "Bioinformatics",
+      "title": "PSSKB: a database of annotated protein structural motifs from AI-based recognition",
+      "summary": "Presents PSSKB, a database of over 5.15 million annotated protein supersecondary-structure motifs (from AI-based recognition) offered as scaffolds for designing artificial antibodies such as affibodies and DARPins.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192999/",
+      "score": 3,
+      "notes": "[TRACK:B] - structural-motif resource explicitly framed for designing affibody/DARPin scaffolds; supporting tool for the route-P (engineered binding protein) designed-binder capability (background)."
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "Binder engineering & structural characterization",
+      "source": "Angew Chem Int Ed Engl",
+      "title": "Magnetic Ultra-High-Throughput Screening for Genuine Directed Evolution in a Test Tube (GENie)",
+      "summary": "Reports GENie, a magnetic ultra-high-throughput screening platform using His6-peptide-functionalized iron-oxide nanoparticles that enables instrument-free directed evolution at a throughput exceeding 10^7 events per second.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217780/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:VERIFY] - instrument-free uHTS directed-evolution platform relevant to binder/protein affinity maturation; carries a quantitative throughput claim (>10^7 events/s) for a human to check."
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "Critical reagents & analytical methods across modalities",
+      "source": "Toxins (Basel)",
+      "title": "Cross-Reactivity Spectra of Anti-Mycotoxin Antibodies: Empirical Evidence, Assay Dependence, and Prospects for Descriptor-Based Prediction",
+      "summary": "Critical review documenting that immunoassay antibody cross-reactivity within structurally related compound families is unpredictable and assay-dependent (polyclonals showing asymmetric within-family recognition), arguing the full cross-reactivity spectrum should be specified in advance as a design target for descriptor-guided and generative/de novo binder design.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239446/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:DEFICIENCY;CANDIDATE] \u2014 names a specific reagent failure mode: antibody cross-reactivity spectra are unpredictable and assay-dependent and polyclonal reagents show asymmetric within-family recognition (a format/lot-dependent selectivity failure that biases or masks results); frames the remedy as defined, descriptor-guided or generatively designed binders with the cross-reactivity spectrum specified as the design target \u2014 bears on the 'defined recombinant replacement for polyclonal reagents' register theme (food/feed mycotoxin domain, so background-level for biopharma CMC). According to PubMed; DOI 10.3390/toxins18120534."
     }
   ]
 }
