@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25",
-  "total": 1125,
+  "generated": "2026-12-26",
+  "total": 1129,
   "articles": [
     {
       "date": "2024-07-01",
@@ -11251,6 +11251,46 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43239446/",
       "score": 3,
       "notes": "[TRACK:B] [FLAG:DEFICIENCY;CANDIDATE] \u2014 names a specific reagent failure mode: antibody cross-reactivity spectra are unpredictable and assay-dependent and polyclonal reagents show asymmetric within-family recognition (a format/lot-dependent selectivity failure that biases or masks results); frames the remedy as defined, descriptor-guided or generatively designed binders with the cross-reactivity spectrum specified as the design target \u2014 bears on the 'defined recombinant replacement for polyclonal reagents' register theme (food/feed mycotoxin domain, so background-level for biopharma CMC). According to PubMed; DOI 10.3390/toxins18120534."
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "Critical-reagent deficiency signals",
+      "source": "PubMed",
+      "title": "Generation and Application-Specific Characterization of Monoclonal Antibodies Targeting the Human Extended Aquaporin-4 Isoform",
+      "summary": "Five monoclonal antibodies against the AQP4ex isoform are generated as renewable, standardized replacements for polyclonal anti-AQP4ex antisera whose finite availability and batch-to-batch variability limit long-term experimental standardization, with each clone showing distinct assay-dependent recognition.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238130/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:DEFICIENCY;CANDIDATE] \u2014 Names a specific reagent failure mode (polyclonal anti-AQP4ex: finite availability + batch-to-batch variability limiting standardization) and the register's 'defined recombinant replacement for polyclonal reagents' remedy; antigen is a neuroscience research reagent, not a biopharma CQA across the admitted modalities, so value is pattern/background-level. The finding that each defined clone is assay-dependent (none validated as exclusively phospho-specific) reinforces that application-specific validation must be built into any designed-binder reagent spec. DOI 10.3390/antib15060114."
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Competitive & adjacent landscape",
+      "source": "PubMed",
+      "title": "Engineering lipid nanoparticles for cell-selective and complementary RNA delivery",
+      "summary": "Anti-CD5-functionalized LNPs redirect mRNA delivery to T cells to generate CAR-T in vivo, a receptor-targeted delivery approach that requires covalent antibody functionalization of the particle.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229658/",
+      "score": 4,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:e;VERIFY] - Receptor-targeted LNP delivery via covalent anti-CD5 surface functionalization; a direct contrast to the engager's non-covalent, works-on-unmodified-vector claim (they modify the particle; the engager does not). Reported B-cell depletion / knockdown percentages are unverified against the source. DOI 10.1080/08982104.2026.2782149."
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "AbRank: A Benchmark for Generalizable Antibody-Antigen Binding Prediction",
+      "summary": "A benchmark and dataset for generalizable antibody-antigen binding prediction across models and unseen targets.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775929v1",
+      "score": 4,
+      "notes": "[TRACK:AB] - Binding-prediction benchmark relevant to affinity/developability prediction in the Phase 2 de novo binder pipeline; evaluates generalization to unseen antibody-antigen pairs. bioRxiv preprint, not peer reviewed; detailed task/metric specifics [UNRETRIEVED]."
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Nanobodies as Enzyme Inhibitors in Cancer: Mechanistic Principles and Therapeutic Applications",
+      "summary": "Review of VHH/nanobody enzyme-inhibition mechanisms and the structural and epitope principles that distinguish catalytic inhibition from mere binding.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238238/",
+      "score": 3,
+      "notes": "[TRACK:A] - Background for VHH binder engineering: how nanobodies reach recessed functional epitopes and the evidence tiers separating functional inhibition from binding affinity; informs Phase 2 de novo VHH design. Review. DOI 10.3390/biotech15050112."
     }
   ]
 }
