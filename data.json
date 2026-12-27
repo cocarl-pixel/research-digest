@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26",
-  "total": 1129,
+  "generated": "2026-12-27",
+  "total": 1133,
   "articles": [
     {
       "date": "2024-07-01",
@@ -11291,6 +11291,46 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43238238/",
       "score": 3,
       "notes": "[TRACK:A] - Background for VHH binder engineering: how nanobodies reach recessed functional epitopes and the evidence tiers separating functional inhibition from binding affinity; informs Phase 2 de novo VHH design. Review. DOI 10.3390/biotech15050112."
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed / Mol Ther",
+      "title": "Species-specific AAVR dominates species-tropism of adeno-associated virus vectors",
+      "summary": "A surface-exposed 265G insertion in the AAV-LK03 capsid drives species-specific transduction by enabling interaction with the AAVR (KIAA0319L) receptor, and supplementing human AAVR rescues low murine transduction in vitro and in vivo.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229558/",
+      "score": 4,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:b] - An engineered capsid insertion that manufactures a receptor interaction is exactly the vector-engineering route the Particle Engager positions against; also maps AAVR as the dominant natural AAV receptor, relevant to the receptor-bridging rationale. DOI 10.1016/j.ymthe.2026.12.023 (According to PubMed)."
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Critical reagents & analytical methods",
+      "source": "PubMed / J Pharm Sci",
+      "title": "Characterization of a chain-specific hinge-region O-glycan in an asymmetric bispecific antibody: site localization, charge heterogeneity, and functional impact",
+      "summary": "An LC-MS/O-glycoprotease workflow localizes a low-abundance (~4%) hinge-region O-glycan to S255 on the VHH-containing chain of an asymmetric IgG1/VHH bispecific, identifying it as a charge-heterogeneity CQA with no measured impact on antigen or FcRn binding.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243212/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:VERIFY] - Analytical/CMC site-localization of a low-abundance CQA on a VHH-containing modality; the kind of CQA-characterization workflow underpinning the analytical/CMC thesis. VERIFY: ~4% occupancy and S255 localization are source-stated. DOI 10.1016/j.xphs.2026.104670 (According to PubMed)."
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "Competitive & adjacent landscape",
+      "source": "PubMed / Sci Transl Med",
+      "title": "CAR T cell therapy moves toward off-the-shelf in vivo engineering",
+      "summary": "A perspective surveying in vivo CAR-T engineering via targeted lentiviral vectors and lipid nanoparticles and the delivery strategies that bypass ex vivo manufacturing.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233279/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:e] - Receptor-targeting/pre-targeting in vivo delivery is competitor category (e); current field survey for Track A competitive situational awareness. DOI 10.1126/scitranslmed.aej0841 (According to PubMed)."
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Biotools & research tools",
+      "source": "News-Medical",
+      "title": "Insilico Medicine launches AI-driven infrastructure to design novel cyclic peptides",
+      "summary": "Insilico launched an automated cyclic-peptide platform pairing its Peptide42 design engine with the LifeStar3 validation lab, coupling computational macrocycle design with phage/mRNA-display screening of very large libraries.",
+      "url": "https://www.news-medical.net/news/20261222/Insilico-Medicine-launches-AI-driven-infrastructure-to-design-novel-cyclic-peptides.aspx",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE;VERIFY] - Capability-landscape item for the admitted macrocycle (route-M) binder class: an automated design+display stack for constrained-peptide binders. VERIFY: library-size/candidate-count claims are vendor-stated."
     }
   ]
 }
