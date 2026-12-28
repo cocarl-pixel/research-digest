@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27",
-  "total": 1133,
+  "generated": "2026-12-28",
+  "total": 1139,
   "articles": [
     {
       "date": "2024-07-01",
@@ -11331,6 +11331,66 @@
       "url": "https://www.news-medical.net/news/20261222/Insilico-Medicine-launches-AI-driven-infrastructure-to-design-novel-cyclic-peptides.aspx",
       "score": 3,
       "notes": "[TRACK:B] [FLAG:MACROCYCLE;VERIFY] - Capability-landscape item for the admitted macrocycle (route-M) binder class: an automated design+display stack for constrained-peptide binders. VERIFY: library-size/candidate-count claims are vendor-stated."
+    },
+    {
+      "date": "2026-12-28",
+      "topic": "AI/ML in protein design",
+      "source": "ACS Chem Biol (PubMed)",
+      "title": "De Novo Design of a Protein Fold for Small-Molecule Binding through Aromatic \u03c0 Stacking",
+      "summary": "Motif-guided generative design produced a novel 85-residue five-helix fold binding the anthracycline doxorubicin at 85 nM, with an X-ray crystal structure confirming the designed \u03c0-stacking interactions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242326/",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:CANDIDATE;STRUCTURE;VERIFY] \u2014 de novo binder-design capability extended to a chemically complex small molecule; doxorubicin is an ADC anthracycline payload class, bearing on the 'ADC payload-class binders' register theme; VERIFY 85 nM Kd + crystal structure of the protein\u2013drug complex. DOI 10.1021/acschembio.6c00917."
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "Binder engineering & structural characterization",
+      "source": "J Med Chem (PubMed)",
+      "title": "Decades in Search of Constrained Peptides: From Discovery to Modern Therapeutics",
+      "summary": "A systematic review of cyclic, stapled, and multicyclic peptide conformational-constraint strategies, cataloguing 47 approved drugs and 32 candidates with their design principles, advantages, and limitations.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241635/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE] \u2014 capability-landscape background for the route-M (macrocycle/constrained-peptide) binder class admitted to the target search; design/cyclization-strategy reference for a sequence-defined macrocyclic critical reagent. DOI 10.1021/acs.jmedchem.6c03475."
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "AI/ML in protein design",
+      "source": "PubMed",
+      "title": "Binding free energy calculations in drug discovery: beyond affinity",
+      "summary": "Review of how binding free-energy (FEP) calculations now predict not only affinity but macrocycle/cyclic-peptide binding, solubility, selectivity and off-target liabilities to support lead decisions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236513/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE] \u2014 Computational affinity+developability prediction explicitly covering macrocycles/cyclic peptides; informs the route-M binder-design toolchain for the target search. Review, RSC Med Chem, DOI 10.1039/d6md00945j."
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "The Production and Quality of Bispecific Antibodies are Influenced by the Choice of Host Cell Lines and Promoter Combinations",
+      "summary": "In a CHO RMCE site-specific-integration platform, promoter combination and host line drove bispecific-antibody monomer purity and titer, showing chain-pairing quality is set by expression design.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239736/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] \u2014 The engager is a bispecific protein, so chain-mispairing/monomer-purity are CQAs both for expressing it (Track A) and for bsAb characterization (Track B). VERIFY per source: ~90% vs ~55% monomer purity and 3.5-4 g/L titer in CHO-K1. Biotechnol J, DOI 10.1002/biot.70363."
+    },
+    {
+      "date": "2026-11-29",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "De novo design of protein binders against scorpion toxins with Claude",
+      "summary": "Demonstrates an autonomous agent-driven de novo protein-binder design pipeline generating binders against scorpion-toxin targets, extending the approach to a new target class.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770019v1",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 De novo binder design is the Phase-2 binder capability; target-generalization companion to the already-logged autonomous 'design binders with Claude' preprint. Target (antivenom) is off-thesis; the value is the method/capability. Preprint 2026-11-29."
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "Competitive & adjacent landscape",
+      "source": "FLCube",
+      "title": "PackGene Licenses Muscle-Tropic AAV Capsid to Lan Feng Group",
+      "summary": "PackGene out-licensed a muscle-tropic AAV capsid, discovered by directed evolution in cynomolgus macaques via its piIcosa platform, to a cardiovascular research group for research use (terms undisclosed).",
+      "url": "https://flcube.com/packgene-licenses-muscle-tropic-aav-capsid-to-lan-feng-group-piicosa-discovered-capsid-advances-cardiovascular-gene-therapy-research/",
+      "score": 4,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:b;IP] \u2014 Capsid-engineering/directed-evolution route (the vector-engineering competitor the drop-in engager positions against) plus a capsid out-licensing/IP move. Research-use license, cardiovascular; financial terms not disclosed. Announced 2026-12-23."
     }
   ]
 }
