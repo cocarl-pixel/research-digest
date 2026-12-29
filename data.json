@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28",
-  "total": 1139,
+  "generated": "2026-12-29",
+  "total": 1142,
   "articles": [
     {
       "date": "2024-07-01",
@@ -11391,6 +11391,36 @@
       "url": "https://flcube.com/packgene-licenses-muscle-tropic-aav-capsid-to-lan-feng-group-piicosa-discovered-capsid-advances-cardiovascular-gene-therapy-research/",
       "score": 4,
       "notes": "[TRACK:A] [FLAG:COMPETITOR:b;IP] \u2014 Capsid-engineering/directed-evolution route (the vector-engineering competitor the drop-in engager positions against) plus a capsid out-licensing/IP move. Research-use license, cardiovascular; financial terms not disclosed. Announced 2026-12-23."
+    },
+    {
+      "date": "2026-12-28",
+      "topic": "AI/ML in protein design",
+      "source": "Protein Eng Des Sel (PubMed)",
+      "title": "Hand-crafted physicochemical features approach language-model performance for nanobody polyreactivity prediction",
+      "summary": "On the NbBench PolyRx benchmark, simple hand-crafted physicochemical features match pretrained protein-language-model embeddings for predicting nanobody polyreactivity, a key developability triage step.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245069/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:VERIFY] \u2014 Polyreactivity is a developability gate for triaging Phase-2 de novo VHH binders and the AAVX-VHH particle arm; a cheap feature-based predictor matching pLMs is directly usable, but the head-to-head benchmark performance claim must be checked against the source (DOI 10.1093/protein/gzag039, Protein Eng Des Sel, epub 2026-12-28)."
+    },
+    {
+      "date": "2026-12-28",
+      "topic": "Biotools & research tools",
+      "source": "J Chem Inf Model (PubMed)",
+      "title": "MolCompose: An Agent-Ready UCSF ChimeraX Plug-In for Composable Analysis of Protein Interfaces",
+      "summary": "A ChimeraX plug-in for composable, agent-driven analysis of protein-complex interfaces, aimed at interpreting and assessing predicted interaction models rather than generating them.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244440/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Interface-analysis tooling for the de novo binder / epitope-characterization workflow (structural characterization is a stated Nautilus strength); addresses the post-prediction bottleneck of interpreting binder-target interfaces (DOI 10.1021/acs.jcim.6c03759, J Chem Inf Model, epub 2026-12-28)."
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "AAV / LNP delivery",
+      "source": "Adv Drug Deliv Rev (PubMed)",
+      "title": "From steric stabilization to modulation of nano-bio interfaces: Polymer-lipid conjugates for nucleic acid delivery",
+      "summary": "Review of PEG and polymer-lipid conjugates in nucleic-acid LNPs, covering their role in colloidal stability, circulation and nano-bio-interface modulation and the limits of PEG as the benchmark shielding polymer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243098/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:CANDIDATE] \u2014 Background for the anti-PEG binder theme (backbone vs end-group specificity) and the LNP particle-arm / LNP-CQA context; characterizes the PEG-lipid chemistry a defined anti-PEG binder would have to discriminate. Review (DOI 10.1016/j.addr.2026.116022, Adv Drug Deliv Rev, epub 2026-12-26)."
     }
   ]
 }
