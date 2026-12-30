@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29",
-  "total": 1142,
+  "generated": "2026-12-30",
+  "total": 1153,
   "articles": [
     {
       "date": "2024-07-01",
@@ -11421,6 +11421,116 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43243098/",
       "score": 3,
       "notes": "[TRACK:AB] [FLAG:CANDIDATE] \u2014 Background for the anti-PEG binder theme (backbone vs end-group specificity) and the LNP particle-arm / LNP-CQA context; characterizes the PEG-lipid chemistry a defined anti-PEG binder would have to discriminate. Review (DOI 10.1016/j.addr.2026.116022, Adv Drug Deliv Rev, epub 2026-12-26)."
+    },
+    {
+      "date": "2026-12-29",
+      "topic": "Competitive & adjacent landscape",
+      "source": "Int J Pharm (PubMed)",
+      "title": "Differential capacity of CD169- and CLEC9A-specific nanobody liposomes to bind to human APCs and elicit T cell activation",
+      "summary": "Single-domain antibodies covalently conjugated to liposomes selectively target APC surface receptors (CD169/CLEC9A) to deliver antigen and activate human T cells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254085/",
+      "score": 4,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:c;COMPETITOR:e] \u2014 covalent binder-to-particle conjugation for receptor-targeted delivery is exactly the competitor route (categories c and e) the non-covalent, no-vector/no-LNP-modification engager positions against. DOI 10.1016/j.ijpharm.2026.127846"
+    },
+    {
+      "date": "2026-12-28",
+      "topic": "Binder engineering & structural characterization",
+      "source": "Comput Struct Biotechnol J (PubMed)",
+      "title": "Rapid and Reliable Structural Modeling of Adaptive Immune Receptors Using an Optimized AlphaFold3 Workflow",
+      "summary": "An optimized AlphaFold3 workflow models antibody and TCR variable domains at near-experimental accuracy with ~45x faster MSA and up to 3.6x faster inference.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251930/",
+      "score": 4,
+      "notes": "[TRACK:B] [FLAG:VERIFY] \u2014 high-throughput accurate structural modeling of antibody/VHH domains is a direct structural-characterization capability for Phase-2 de novo binder design and binder QC; VERIFY the 45x MSA / 3.6x inference speed claims. DOI 10.34133/csbj.0264"
+    },
+    {
+      "date": "2026-12-29",
+      "topic": "Binder engineering & structural characterization",
+      "source": "J Chem Inf Model (PubMed)",
+      "title": "AnewDPSA: Solvent-Conditioned Ensemble Representations for Regime-Aware Cyclic Peptide Permeability Prediction",
+      "summary": "A solvent-conditioned MD-ensemble framework predicts membrane permeability of large (>=9-monomer) macrocyclic peptides from conformation-dependent polar surface area.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253141/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE] \u2014 developability-prediction tooling for the route-M macrocycle/constrained-peptide binder class admitted to the target search on 2026-09-16. DOI 10.1021/acs.jcim.6c03050"
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "Binder engineering & structural characterization",
+      "source": "RSC Med Chem (PubMed)",
+      "title": "Structure-permeability relationships of side-chain variants of a membrane-permeable macrocyclic decapeptide",
+      "summary": "Side-chain/alanine scanning of a computationally designed membrane-permeable cyclic decapeptide (eD10.41) maps which residues govern passive permeability.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245885/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE] \u2014 SAR for engineering cell-permeable designed macrocycles; informs developability specs for a sequence/structure-defined macrocycle binder (route M). DOI 10.1039/d6md01032f"
+    },
+    {
+      "date": "2026-12-29",
+      "topic": "AI/ML in protein design",
+      "source": "Curr Opin Struct Biol (PubMed)",
+      "title": "Recent developments in protein language model training",
+      "summary": "A current review of protein language model training advances and the reusable representations and sequence priors they provide for prediction and generative design.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253807/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 background on the PLM capability underpinning de novo binder design and developability/affinity prediction (Phase-2 capability). DOI 10.1016/j.sbi.2026.103452"
+    },
+    {
+      "date": "2026-12-29",
+      "topic": "AI/ML in protein design",
+      "source": "Curr Opin Struct Biol (PubMed)",
+      "title": "Can artificial intelligence-based structure prediction identify direct protein-protein interactions?",
+      "summary": "A review assessing whether AlphaFold-class structure prediction reliably distinguishes genuine protein-protein interfaces proteome-wide.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253752/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 bears on using co-folding/binding prediction to validate designed binder-target interfaces, a Phase-2 de novo binder design check. DOI 10.1016/j.sbi.2026.103467"
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "Critical reagents & analytical methods",
+      "source": "BioPharm International",
+      "title": "Refeyn raises over $32 million Series C to accelerate mass photometry in biomanufacturing",
+      "summary": "Mass-photometry instrument maker Refeyn closed a >$32M oversubscribed Series C to adapt its label-free single-molecule method for GMP testing of AAV and antibody therapies.",
+      "url": "https://www.biopharminternational.com/view/refeyn-series-c-funding-mass-photometry-biomanufacturing",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:VERIFY] \u2014 mass photometry is a named empty/partial/full AAV capsid-content and capsid-titer analytical method; a vendor scaling it toward GMP release testing bears on assay choice for the platform; VERIFY the $32M figure."
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Biotools & research tools",
+      "source": "R&D World",
+      "title": "Benchling AI can now order lab work directly from 10 partners",
+      "summary": "Benchling's AI agents can place orders with 10 partners (incl. Twist, Ginkgo, GenScript), shifting scientists from placing to approving orders.",
+      "url": "https://www.rdworldonline.com/benchling-ai-direct-ordering-10-lab-partners/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 directly relevant to Nautilus Logic's planned Benchling (ELN/LIMS) migration; expands what the platform automates end-to-end."
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "Competitive & adjacent landscape",
+      "source": "PatSnap (patent AU2026272651A1)",
+      "title": "Sangamo AAV capsid-engineering patent application (AU2026272651A1) published",
+      "summary": "A Sangamo patent application covering methods and compositions to develop AAV capsids with a desired characteristic versus a natural serotype was published 2026-12-10.",
+      "url": "https://eureka.patsnap.com/patent/AU2026272651A1",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:IP;COMPETITOR:b;VERIFY] \u2014 capsid-engineering IP from a vector-engineering competitor (category b); FTO-relevant to the engager's 'no vector engineering' positioning; VERIFY claim scope against the primary filing."
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Binder engineering & structural characterization",
+      "source": "J Org Chem",
+      "title": "Synthesis of Pseudoxylallemycin B: a Naturally Occurring N-methylated Cyclic Tetrapeptide",
+      "summary": "First total synthesis of the N-methylated cyclic tetrapeptide pseudoxylallemycin B via a chloride-ion-assisted DEPBT macrocyclization that overcomes the reduced coupling efficiency and C-terminal epimerization typical of N-methylated cyclotetrapeptides.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225064/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE] - route-M build chemistry: a cyclization strategy for N-methylated constrained cyclic tetrapeptides (DEPBT + chloride ion, preorganized conformation), relevant to synthetic-macrocycle binder synthesis. DOI 10.1021/acs.joc.6c02402."
+    },
+    {
+      "date": "2026-11-28",
+      "topic": "Critical reagents & analytical methods",
+      "source": "bioRxiv",
+      "title": "Dual-Color Fluorescence Cross-Correlation Spectroscopy for Quantifying Cargo Loading and Heterogeneity in Lipid Nanoparticles",
+      "summary": "Dual-color fluorescence cross-correlation spectroscopy is used to quantify cargo loading and content heterogeneity across individual lipid nanoparticles.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769873v1",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:VERIFY] - analytical method for per-particle LNP cargo loading and content-heterogeneity (LNP CQA / particle-content characterization); preprint carries quantitative loading/heterogeneity claims to verify at source. Nov-28 preprint, logged as background."
     }
   ]
 }
