@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30",
-  "total": 1153,
+  "generated": "2026-12-31",
+  "total": 1156,
   "articles": [
     {
       "date": "2024-07-01",
@@ -11531,6 +11531,36 @@
       "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769873v1",
       "score": 3,
       "notes": "[TRACK:B] [FLAG:VERIFY] - analytical method for per-particle LNP cargo loading and content-heterogeneity (LNP CQA / particle-content characterization); preprint carries quantitative loading/heterogeneity claims to verify at source. Nov-28 preprint, logged as background."
+    },
+    {
+      "date": "2026-12-30",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "A multi-pose docking-based computational framework for predicting affinity-enhancing mutations in nanobodies",
+      "summary": "A docking + alanine-scan + saturation-mutagenesis + \u0394\u0394G-filtering workflow predicted double mutations that experimentally restored a humanized nanobody's binding affinity without loss of thermal stability.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257020/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:VERIFY] \u2014 In-silico nanobody affinity-maturation pipeline (ZDOCK/RDOCK multi-pose docking, alanine scan, \u0394\u0394G stability filter), directly applicable to Phase-2 maturation of de novo VHH binders that would replace the borrowed AAVX-VHH particle arm; single anti-B7-H3 model case, ELISA-level validation. VERIFY: the two validated double mutants (D65R/E111K, V109R/E111R) and the claimed affinity gain. DOI 10.1093/protein/gzag040."
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "De Novo Ice-Binding Protein Design with Generative Deep Learning",
+      "summary": "Generative deep-learning pipeline designs de novo ice-binding proteins, extending de novo binder design to a flat, repetitive crystalline-surface target class.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776266v1",
+      "score": 3,
+      "notes": "[TRACK:B] - route-P de novo binder design capability (Phase 2); generative deep-learning design against a flat, ordered crystalline-surface target broadens the de novo binder toolkit relevant to designed binders for non-protein/particle surfaces. Target off-thesis; value is the method."
+    },
+    {
+      "date": "2026-11-16",
+      "topic": "AI/ML in protein design",
+      "source": "bioRxiv",
+      "title": "De Novo Design of Miniprotein Binders Targeting the Leptin-Binding Site of the Leptin Receptor",
+      "summary": "De novo designed miniprotein binders that target the leptin-binding (ligand) site of the leptin receptor, a cell-surface receptor.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.766359v1",
+      "score": 3,
+      "notes": "[TRACK:AB] - de novo binders against a cell-surface receptor ligand-binding site: Phase-2 de-novo-binder capability and a direct precedent for the engager Cell Arm (receptor targeting). Posted 2026-11-16, logged as background."
     }
   ]
 }
