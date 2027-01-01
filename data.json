@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31",
-  "total": 1156,
+  "generated": "2027-01-01",
+  "total": 1159,
   "articles": [
     {
       "date": "2024-07-01",
@@ -11561,6 +11561,36 @@
       "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.766359v1",
       "score": 3,
       "notes": "[TRACK:AB] - de novo binders against a cell-surface receptor ligand-binding site: Phase-2 de-novo-binder capability and a direct precedent for the engager Cell Arm (receptor targeting). Posted 2026-11-16, logged as background."
+    },
+    {
+      "date": "2026-12-31",
+      "topic": "Critical reagents & analytical methods",
+      "source": "PubMed",
+      "title": "Towards efficient chromatography-based downstream processes of adeno-associated virus vector particles using mechanistic models",
+      "summary": "Mechanistic-model-based anion-exchange linear-gradient elution separates full from empty AAV capsids at >90% purity and recovery, scaled 300-fold to a 50 L culture.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263278/",
+      "score": 3,
+      "notes": "[TRACK:B] \u2014 Chromatographic (non-binder) incumbent method for the full/empty-capsid CQA; useful background/contrast for the register's conformation-selective full-vs-empty AAV capsid binder theme. DOI 10.1016/j.nbt.2026.12.012."
+    },
+    {
+      "date": "2026-12-31",
+      "topic": "Competitive & adjacent landscape",
+      "source": "PubMed",
+      "title": "Modular Engineering of Protein Nanoparticles for Programmable Receptor Targeting and Cargo Loading",
+      "summary": "A designed synthetic nucleocapsid is modularly retargeted to EGFR/Her2/\u03b1v\u03b26-expressing cancer cells by genetic fusion of receptor-binding domains, with programmable RNA or small-molecule cargo.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261827/",
+      "score": 3,
+      "notes": "[TRACK:A] [FLAG:COMPETITOR:e] \u2014 IPD/Baker; receptor-targeted delivery via particle engineering (genetic fusion) \u2014 the \"engineer the particle\" approach that contrasts with Nautilus Logic's bridging of unmodified vectors; landscape datapoint for receptor-targeting/pre-targeting delivery. DOI 10.1021/acs.bioconjchem.6c00516."
+    },
+    {
+      "date": "2026-12-31",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Genetically Encoded Peptide-Carbohydrate Backbone Hybrids",
+      "summary": "Carbohydrate-derived carboxylic acids are ribosomally incorporated into peptide backbones via flexizyme/FIT and stay compatible with thioether macrocyclization, expanding the building-block repertoire for mRNA-display macrocycles.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262208/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:MACROCYCLE] \u2014 Suga lab; expands genetically-encoded building blocks for RaPID/mRNA-display macrocyclic binders (route-M capability for designed, sequence-defined binders). DOI 10.1002/anie.6017565."
     }
   ]
 }
