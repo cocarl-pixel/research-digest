@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01",
-  "total": 1159,
+  "generated": "2027-01-02",
+  "total": 1162,
   "articles": [
     {
       "date": "2024-07-01",
@@ -11591,6 +11591,36 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43262208/",
       "score": 3,
       "notes": "[TRACK:B] [FLAG:MACROCYCLE] \u2014 Suga lab; expands genetically-encoded building blocks for RaPID/mRNA-display macrocyclic binders (route-M capability for designed, sequence-defined binders). DOI 10.1002/anie.6017565."
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Engineering a Bispecific Nanobody Format Using a De Novo-Designed Helix-Bundle Heterodimer",
+      "summary": "A de novo-designed four-helix-bundle heterodimer scaffold links two nanobodies (anti-EGFR + anti-GFP) into a geometrically controlled two-chain bispecific, validated by X-ray crystallography.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43264800/",
+      "score": 3,
+      "notes": "[TRACK:AB] [FLAG:STRUCTURE] \u2014 a de novo-designed modular heterodimer that arranges two binders with defined geometry is a candidate Linker/format architecture for the Particle Arm + Linker + Cell Arm engager and a Track-B de novo binder-scaffold capability; X-ray crystal structure confirms the designed interface (DOI 10.1021/acsomega.6c08288)."
+    },
+    {
+      "date": "2026-12-31",
+      "topic": "AAV / LNP delivery",
+      "source": "PubMed",
+      "title": "Evaluating safety of targeted nanoparticles for RNA delivery: from preclinical studies to clinical translation",
+      "summary": "Review of preclinical-to-clinical safety paradigms for ligand-targeted RNA-LNPs, covering ionizable/PEG-lipid toxicity, RNA innate-immune activation, biodistribution/genotoxicity, and the lack of standardized safety-testing frameworks.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263242/",
+      "score": 3,
+      "notes": "[TRACK:A] \u2014 background review on ligand-targeted RNA-LNP delivery safety and the absence of standardized safety-testing frameworks; context for the delivery track and for anti-PEG / ligand-receptor targeting (DOI 10.1016/j.addr.2026.116026)."
+    },
+    {
+      "date": "2026-12-30",
+      "topic": "Binder engineering & structural characterization",
+      "source": "PubMed",
+      "title": "Molecular basis of human UGCG-mediated glucosylceramide synthesis revealed by protein design and cryo-EM",
+      "summary": "Cryo-EM structures of human UGCG in the apo state and in complexes with a trafficking chaperone (CNIH4) and several inhibitors/substrate were determined using a designed protein binder as a structural aid.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258007/",
+      "score": 3,
+      "notes": "[TRACK:B] [FLAG:STRUCTURE] \u2014 A designed protein binder was the enabling reagent to obtain cryo-EM structures of a small Golgi membrane enzyme (UGCG); concrete demonstration of designed binders as critical structural-characterization reagents (Track-B thesis that binder-engineering capability creates critical reagents) and of binder-design capability (Phase 2). Target (UGCG; Gaucher/Parkinson's) off-thesis; value is the designed-binder-as-structural-tool method. DOI 10.1073/pnas.2632413124."
     }
   ]
 }
